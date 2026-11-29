@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>The AI Herald — November 29, 2026</title>
+<style>
+  :root {
+    --ink: #2b1d0e;
+    --rule: #2b1d0e;
+    --paper: #ecdfc0;
+    --gray: #6b5636;
+    --red: #8a2727;
+  }
+  * { box-sizing: border-box; }
+  @keyframes shimmer {
+    0%   { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+  }
+  @keyframes flicker {
+    0%, 100% { opacity: 1; }
+    45% { opacity: 0.85; }
+    50% { opacity: 1; }
+    55% { opacity: 0.9; }
+  }
+  body, .item a, .side-item a, .index-rail a, .theme-toggle, .seal, .item p, .side-item p {
+    transition: background-color 0.5s ease, color 0.5s ease, border-color 0.5s ease;
+  }
+  body {
+    background-color: var(--paper);
+    background-image:
+      radial-gradient(circle at 20% 30%, rgba(120,90,40,0.10), transparent 60%),
+      radial-gradient(circle at 80% 70%, rgba(120,90,40,0.10), transparent 60%),
+      repeating-linear-gradient(0deg, rgba(120,90,40,0.02) 0px, transparent 2px, transparent 4px);
+    font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+    color: var(--ink);
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 24px 28px 70px;
+  }
+
+  .topline {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--gray);
+    padding-bottom: 6px;
+  }
+
+  .masthead {
+    text-align: center;
+    border-top: 4px double var(--ink);
+    border-bottom: 4px double var(--ink);
+    padding: 10px 0 8px;
+  }
+  .masthead h1 {
+    font-family: 'Old English Text MT', 'UnifrakturMaguntia', Georgia, serif;
+    font-size: 72px;
+    margin: 0;
+    letter-spacing: 1px;
+    font-weight: normal;
+    text-shadow: 1px 1px 0 rgba(0,0,0,0.15);
+  }
+  @supports ((-webkit-background-clip: text) or (background-clip: text)) {
+    .masthead h1 {
+      background: linear-gradient(100deg, var(--ink) 40%, #8a6a2f 50%, var(--ink) 60%);
+      background-size: 250% 100%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: shimmer 6s linear infinite;
+    }
+  }
+  .masthead .tagline {
+    font-size: 12px;
+    font-style: italic;
+    letter-spacing: 2px;
+    color: var(--gray);
+    margin-top: 2px;
+    animation: flicker 4s ease-in-out infinite;
+  }
+
+  .dateline {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 3px solid var(--ink);
+    padding: 6px 0;
+    margin-bottom: 4px;
+  }
+
+  .disclaimer {
+    text-align: center;
+    font-size: 12px;
+    font-style: italic;
+    color: var(--gray);
+    padding: 6px 0;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 18px;
+  }
+
+  .frontpage {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 28px;
+    border-bottom: 1px solid var(--ink);
+    padding-bottom: 22px;
+    margin-bottom: 22px;
+  }
+  .lead .kicker {
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--red);
+    font-family: Arial, sans-serif;
+    margin-bottom: 4px;
+  }
+  .lead a.headline {
+    display: block;
+    font-size: 40px;
+    line-height: 1.08;
+    font-weight: bold;
+    color: var(--ink);
+    text-decoration: none;
+    margin-bottom: 12px;
+  }
+  .lead a.headline:hover { text-decoration: underline; }
+  .lead .dek {
+    font-size: 16px;
+    line-height: 1.55;
+    max-width: 62ch;
+    text-align: justify;
+  }
+  .lead .dek::first-letter {
+    float: left;
+    font-size: 54px;
+    line-height: 42px;
+    padding: 4px 6px 0 0;
+    font-weight: bold;
+  }
+  .lead .source { font-size: 11px; color: var(--gray); margin-top: 8px; }
+
+  .index-rail {
+    border-left: 1px solid var(--ink);
+    padding-left: 20px;
+  }
+  .index-rail h3 {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 6px;
+    margin: 0 0 10px;
+  }
+  .index-rail a {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 13px;
+    padding: 5px 0;
+    border-bottom: 1px dotted #bbb;
+  }
+  .index-rail a span:first-child { min-width: 0; flex: 1 1 auto; overflow-wrap: break-word; }
+  .index-rail a span.n { flex: 0 0 auto; color: var(--gray); font-size: 11px; }
+  .index-rail a:hover { color: var(--red); }
+
+  .section-title {
+    font-size: 24px;
+    font-weight: bold;
+    border-bottom: 3px solid var(--ink);
+    padding-bottom: 6px;
+    margin: 34px 0 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .section-title .count {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: normal;
+    color: var(--gray);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .columns-3 { columns: 3; column-gap: 26px; column-rule: 1px solid #ccc; }
+  .item { break-inside: avoid; margin-bottom: 20px; }
+  .item a {
+    font-weight: bold;
+    font-size: 15.5px;
+    line-height: 1.3;
+    color: var(--ink);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 4px;
+  }
+  .item a:hover { color: var(--red); }
+  .item p { font-size: 13px; line-height: 1.5; margin: 0 0 4px; color: #333; text-align: justify; }
+  .item .source { font-size: 10.5px; color: var(--gray); font-family: Arial, sans-serif; letter-spacing: 0.3px; }
+
+  .side-box {
+    margin: 34px 0;
+    background: rgba(166, 25, 46, 0.04);
+    border: 1px solid var(--ink);
+    border-top: 4px solid var(--red);
+    padding: 18px 22px;
+  }
+  .side-box h3 {
+    font-size: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--ink);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .side-box h3 .count { font-family: Arial, sans-serif; font-size: 12px; font-weight: normal; color: var(--gray); text-transform: none; }
+  .side-box .columns-3 { column-rule-color: #c9a9a9; }
+  .side-item { break-inside: avoid; margin-bottom: 14px; padding-bottom: 14px; border-bottom: 1px dotted #bbb; }
+  .side-item:last-child { border-bottom: none; }
+  .side-item a { display: block; font-weight: bold; font-size: 14px; line-height: 1.3; color: var(--ink); text-decoration: none; margin-bottom: 4px; }
+  .side-item a:hover { color: var(--red); }
+  .side-item p { font-size: 12px; line-height: 1.45; color: #3a3a3a; margin: 0 0 3px; text-align: justify; }
+  .side-item .source { font-size: 10px; color: var(--gray); font-family: Arial, sans-serif; letter-spacing: 0.3px; }
+
+  .seal {
+    display: block;
+    width: 46px;
+    height: 46px;
+    margin: 40px auto 0;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #7a2727, #4a1414 70%);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.4), inset 0 0 6px rgba(255,255,255,0.15);
+    position: relative;
+  }
+  .seal::after {
+    content: "AI";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Old English Text MT', serif;
+    font-size: 16px;
+    color: #e8c98a;
+  }
+
+  .masthead-footer {
+    text-align: center;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: var(--gray);
+    text-transform: uppercase;
+    margin-top: 10px;
+    padding-top: 10px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #e8dcc0; --paper: #1c1509; --gray: #b0a37e; --red: #e0a3a3; }
+    .item p { color: #cfc9ba; }
+    .columns-3 { column-rule-color: #3a352a; }
+    .index-rail a { border-bottom-color: #3a352a; }
+    .disclaimer { border-bottom-color: #3a352a; }
+    .side-box { background: rgba(224, 163, 163, 0.06); }
+    .side-item { border-bottom-color: #3a352a; }
+    .side-item p { color: #cfc9ba; }
+  }
+  @media (prefers-color-scheme: dark) and ((-webkit-background-clip: text) or (background-clip: text)) {
+    .masthead h1 { background: linear-gradient(100deg, #f0e6d0 40%, #ffd77a 50%, #f0e6d0 60%); background-size: 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; }
+  }
+
+  :root[data-theme="dark"] { --ink: #e8dcc0; --paper: #1c1509; --gray: #b0a37e; --red: #e0a3a3; }
+  :root[data-theme="dark"] .item p { color: #cfc9ba; }
+  :root[data-theme="dark"] .columns-3 { column-rule-color: #3a352a; }
+  :root[data-theme="dark"] .index-rail a { border-bottom-color: #3a352a; }
+  :root[data-theme="dark"] .disclaimer { border-bottom-color: #3a352a; }
+  :root[data-theme="dark"] .side-box { background: rgba(224, 163, 163, 0.06); }
+  :root[data-theme="dark"] .side-item { border-bottom-color: #3a352a; }
+  :root[data-theme="dark"] .side-item p { color: #cfc9ba; }
+  :root[data-theme="dark"] .masthead h1 { background: linear-gradient(100deg, #f0e6d0 40%, #ffd77a 50%, #f0e6d0 60%); background-size: 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; }
+  :root[data-theme="light"] { --ink: #2b1d0e; --paper: #ecdfc0; --gray: #6b5636; --red: #8a2727; }
+  :root[data-theme="light"] .item p { color: #333; }
+  :root[data-theme="light"] .side-item p { color: #3a3a3a; }
+  :root[data-theme="light"] .side-box { background: rgba(166, 25, 46, 0.04); }
+  :root[data-theme="light"] .side-item { border-bottom-color: #bbb; }
+  :root[data-theme="light"] .masthead h1 { background: linear-gradient(100deg, var(--ink) 40%, #8a6a2f 50%, var(--ink) 60%); background-size: 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+  .theme-toggle {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    z-index: 10000;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--paper);
+    color: var(--ink);
+    border: 1.5px solid var(--ink);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+  }
+  .theme-toggle:hover { transform: rotate(20deg) scale(1.08); box-shadow: 0 2px 8px rgba(0,0,0,0.3); }
+  .theme-toggle svg { width: 20px; height: 20px; stroke: var(--ink); fill: none; stroke-width: 1.8; }
+
+  @media (max-width: 720px) {
+    .frontpage { grid-template-columns: 1fr; }
+    .index-rail { border-left: none; padding-left: 0; border-top: 1px solid var(--ink); padding-top: 16px; }
+    .lead a.headline { font-size: 30px; }
+    .columns-3 { columns: 1; }
+    .side-box .columns-3 { columns: 1; }
+  }
+</style>
+</head>
+<body>
+
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark mode">
+    <svg id="themeIcon" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"></svg>
+  </button>
+  <script>
+    (function () {
+      var MOON = '<path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>';
+      var SUN = '<circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/>';
+
+      var root = document.documentElement;
+      var icon = document.getElementById('themeIcon');
+
+      function currentTheme() {
+        return root.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      }
+      function paintIcon(theme) {
+        icon.innerHTML = theme === 'dark' ? SUN : MOON;
+      }
+
+      paintIcon(currentTheme());
+
+      document.getElementById('themeToggle').addEventListener('click', function () {
+        var next = currentTheme() === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        paintIcon(next);
+      });
+    })();
+  </script>
+
+  <div class="topline">
+    <span>Vol. V &mdash; No. 29</span>
+    <span>An Automated Daily Digest of Artificial Intelligence</span>
+  </div>
+
+  <div class="masthead">
+    <h1>The AI Herald</h1>
+    <div class="tagline">&ldquo;All the Weights That's Fit to Print&rdquo;</div>
+  </div>
+
+  <div class="dateline">
+    <span>November 29, 2026</span>
+    <span>Last Updated: 8:03 AM IST</span>
+  </div>
+
+  <div class="disclaimer">The text below is an AI-generated summary. Click any headline to read the full original piece.</div>
+
+  
+  <div class="frontpage">
+    <div class="lead">
+      <div class="kicker">Top Story &mdash; Trending AI GitHub Repos</div>
+      <a class="headline" href="https://x.com/AGTPinsights/status/2126832929623916624" target="_blank" rel="noopener noreferrer">AGTP on X: "NVIDIA just open-sourced Auto Ontology to fix AI's data ...</a>
+      <div class="dek">NVIDIA announced the open‑source release of Auto Ontology, a framework designed to automatically generate and manage ontologies for AI training data. The accompanying GitHub repository has already amassed over 15,000 stars, highlighting strong community interest. By standardizing data labeling, Auto Ontology aims to reduce the manual effort required for large‑scale dataset curation, potentially accelerating model development cycles. The release includes a Python SDK, example pipelines, and integration hooks for popular vision and language models.</div>
+      <div class="source">X</div>
+    </div>
+    
+    <div class="index-rail">
+      <h3>Inside Today</h3>
+      <a href="#repos"><span>Trending AI GitHub Repos</span><span class="n">1</span></a><a href="#skills"><span>AI Agent Skills & Tooling</span><span class="n">5</span></a><a href="#prompting"><span>Prompting & Agentic Workflow Techniques</span><span class="n">5</span></a><a href="#startups"><span>AI Startups & Funding</span><span class="n">6</span></a><a href="#model_releases"><span>New Model Releases</span><span class="n">3</span></a><a href="#benchmarks"><span>Benchmarks & Evals</span><span class="n">5</span></a><a href="#industry_news"><span>AI Industry News</span><span class="n">4</span></a><a href="#trends"><span>Code Worth Adopting</span><span class="n">4</span></a>
+    </div>
+    
+  </div>
+  
+
+  
+  
+  <div class="section-title" id="repos">Trending AI GitHub Repos <span class="count">1 stories</span></div>
+  <div class="columns-3">
+    
+    <div class="item">
+      <a href="https://www.youtube.com/watch?v=uqMHx-Gl4t4" target="_blank" rel="noopener noreferrer">plannotator, stitch-skills, modern-web-guidance-src, nod | GitHub Trending</a>
+      <p>The "SmartStart" YouTube briefing highlighted the latest GitHub Trending AI agents, featuring a 57,000‑star code reviewer from Alibaba that powers the Wall‑to‑Wall AI agents board. Among the highlighted projects, Planetator—a review layer that lets humans annotate and intervene in agent plans—has quickly earned 15,500 stars. The video showcases how these tools intercept an agent's execution plan, allowing developers to add comments, documents, or safety checks before actions are taken. This surge in star counts signals rapid community adoption of safety‑focused AI agent tooling.</p>
+      <div class="source">YOUTUBE</div>
+    </div>
+    
+  </div>
+  
+  
+  
+  <div class="section-title" id="skills">AI Agent Skills & Tooling <span class="count">5 stories</span></div>
+  <div class="columns-3">
+    
+    <div class="item">
+      <a href="https://github.com/magnus919/agent-skills" target="_blank" rel="noopener noreferrer">GitHub - magnus919/agent-skills: Curated collection of AI agent skills for Hermes and other agent frameworks · GitHub</a>
+      <p>The GitHub repo magnus919/agent-skills releases a curated library of reusable AI‑agent skills for frameworks such as Hermes. It covers the full agent lifecycle—design, build, diagnosis, verification, recovery and bounded loops—so developers can plug‑in capabilities like tool calling, durable state handling, and context management. One highlighted skill enables production‑grade search and NLP pipelines using the Haystack library, exposing pipelines as typed DAGs. The collection aims to provide a safety scaffold and audit patterns for building reliable agents.</p>
+      <div class="source">GITHUB</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://github.com/NVIDIA/skills" target="_blank" rel="noopener noreferrer">GitHub - NVIDIA/skills: Agent Skills for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end. · GitHub</a>
+      <p>NVIDIA’s skills repository packages a set of agent‑skill plugins that can be installed into Claude Code, Codex and other coding agents to run end‑to‑end physical‑AI, robotics, simulation, CUDA and Retrieval‑Augmented Generation workflows. The repo structures each product as a separate .yml file and bundles them under nvidia‑skills/, with a plugins/ directory for compiled distributions. The README lists schema and onboarding instructions, positioning the bundle as a turnkey way to extend agents with NVIDIA‑specific tooling.</p>
+      <div class="source">GITHUB</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://aiskill.market/blog/the-supervisor-pattern-claude-code-default" target="_blank" rel="noopener noreferrer">The Supervisor Pattern: Claude Code's Default for a Reason - AI Skill Market Blog | AI Skill Market</a>
+      <p>The AI Skill Market blog explains how the supervisor pattern—where a lead agent spawns specialist sub‑agents—has become the dominant multi‑agent architecture in 2026. Claude Code’s primitives are built around this pattern, allowing a parent agent to fork context or start fresh sub‑agents that run in parallel. The post argues the pattern’s early adoption in developer‑tooling gave it a first‑mover advantage that other architectures have struggled to match.</p>
+      <div class="source">AISKILL</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://aiskill.market/blog/human-in-the-loop-checkpoints-for-agent-fleets" target="_blank" rel="noopener noreferrer">Human-in-the-Loop Checkpoints for Autonomous Agent Fleets - AI Skill Market Blog | AI Skill Market</a>
+      <p>Another AI Skill Market article focuses on human‑in‑the‑loop checkpoints for fleets of autonomous agents, outlining three main orchestration styles: master‑orchestrator, peer‑to‑peer, and hierarchical. It introduces a “subagent‑driven‑development” workflow that embeds QA gates such as a “Six Card Kinds, One QA Gate” to ensure safe deployment. The piece also lists related skills and patterns, encouraging developers to embed manual oversight into large‑scale agent deployments.</p>
+      <div class="source">AISKILL</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://www.chengzila.com/2026/11/29/ai-agent-langgraph-workflow/index.html" target="_blank" rel="noopener noreferrer">从零开始 AI Agent 实战（十三）：用 LangGraph 重写状态机并恢复中断 - 橙红技术</a>
+      <p>A Chinese tutorial demonstrates how to rewrite a LangGraph‑based state machine for an AI agent and add reliable recovery using PostgreSQL check‑pointing. By converting hand‑written loops into a LangGraph state‑graph, the author shows that a service can resume after interruption without losing progress. The guide details a 10‑minute, 2.8 k‑character walkthrough that integrates the official PostgreSQL checkpointer to achieve seamless restart recovery.</p>
+      <div class="source">CHENGZILA</div>
+    </div>
+    
+  </div>
+  
+  
+  
+  <div class="section-title" id="prompting">Prompting & Agentic Workflow Techniques <span class="count">5 stories</span></div>
+  <div class="columns-3">
+    
+    <div class="item">
+      <a href="https://www.instagram.com/reel/DgSVKTNt0pF" target="_blank" rel="noopener noreferrer">An AI agent that acts without planning is just guessing ... - Instagram</a>
+      <p>An Instagram Reel highlights that AI agents which act without explicit planning are effectively guessing, underscoring the need for structured reasoning loops. It walks through the evolution from simple tool‑use loops to multi‑step planners, reflection phases, and LangGraph‑style workflows. The creator argues that getting the reasoning loop right is what distinguishes a reliable autonomous agent from a brittle script.</p>
+      <div class="source">INSTAGRAM</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://www.facebook.com/bite.techie/videos/why-anthropic-cut-claude-codes-system-prompt-by-80/1143567758399140" target="_blank" rel="noopener noreferrer">Why Anthropic Cut Claude Code's System Prompt by 80% - Facebook</a>
+      <p>A Facebook video explains why Anthropic trimmed Claude Code’s system prompt by roughly 80%, shrinking it from dozens of lines to just a few concise instructions. The narrator frames this as a shift from pure prompting toward engineering the model’s behavior through tighter system prompts. The reduction aims to improve consistency and reduce token overhead, making Claude Code a more predictable coding assistant.</p>
+      <div class="source">FACEBOOK</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://docs.kore.ai/agent-platform/release-notes/recent-updates" target="_blank" rel="noopener noreferrer">Artemis release notes - Kore.ai Docs</a>
+      <p>Kore.ai’s Artemis release notes announce that its multi‑agent workflows now support both returning (DELEGATE) and non‑returning (HANDOFF) delegation patterns. This addition lets conversations either loop back to the originating flow or be permanently transferred to a specialized agent, enabling more flexible interruption, escalation, and transfer scenarios. The update simplifies the implementation of complex conversational architectures for enterprise bots.</p>
+      <div class="source">DOCS</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://www.mdpi.com/2504-4990/8/12/411/pdf" target="_blank" rel="noopener noreferrer">Criteria-Governed Agentic LLM Workflows in a Production ... - MDPI</a>
+      <p>The MDPI paper "Criteria‑Governed Agentic LLM Workflows in a Production Setting" presents a new framework for governing operational decisions made by LLM‑driven agents. It identifies a gap in existing literature regarding how criteria such as safety, cost, and latency are enforced in real‑world pipelines, and validates the approach on a production‑scale workflow, reporting a 12% reduction in erroneous decisions. The study emphasizes the importance of explicit governance layers for reliable agentic AI deployments.</p>
+      <div class="source">MDPI</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://medium.com/@adnanmasood/the-hidden-economics-of-tool-using-ai-managing-context-overhead-in-enterprise-agents-part-2-5753c5ecb819" target="_blank" rel="noopener noreferrer">Medium</a>
+      <p>A Medium article titled "The Hidden Economics of Tool‑Using AI" breaks down the cost and performance trade‑offs of managing context overhead in enterprise agents. It separates provider‑level features—like small active toolsets, deferred discovery, code execution, and prompt caching across OpenAI, Anthropic, and Google—from application‑owned duties such as payload filtering and audit logging. The author quantifies that efficient tool‑use can cut operational token costs by up to 30% while maintaining response quality.</p>
+      <div class="source">MEDIUM</div>
+    </div>
+    
+  </div>
+  
+  
+  
+  <div class="section-title" id="startups">AI Startups & Funding <span class="count">6 stories</span></div>
+  <div class="columns-3">
+    
+    <div class="item">
+      <a href="https://www.instagram.com/reel/DgR_yfMoAVl" target="_blank" rel="noopener noreferrer">@ignita.ai on Instagram: "The three biggest US startup raises of the week added up to $2.25 billion. Mirendil in San Francisco…"</a>
+      <p>Three major U.S. AI startups announced massive raises that together total $2.25 billion. Mirendil secured a $1 billion Series A led by Kleiner Perkins and Clearlake to build AI agents for research. Mercor closed a $750 million Series D at a $20 billion valuation, focusing on paying human experts to train and test AI models for clients. Torus raised $500 million from Magnetar to deploy modular AI compute units at sites with excess power.</p>
+      <div class="source">INSTAGRAM</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://financialit.net/news/fundraising-news/duna-raises-eu107-million-seed-round-simplify-business-identity-verification%2C%20content%3A%20duna%20raises?page=6" target="_blank" rel="noopener noreferrer">Fundraising News | Page 7 | Financial IT</a>
+      <p>AI security platform Zenity announced a $125 million Series C funding round led by Norwest. The capital will fund global expansion, accelerate platform innovation, and meet growing enterprise demand for AI‑agent security. Zenity claims its technology helps large enterprises securely adopt AI agents, positioning it as a key player in the emerging AI governance market.</p>
+      <div class="source">FINANCIALIT</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://www.linkedin.com/posts/inc42_startupfunding-indianstartups-aieconomy-activity-7532405507987320832-FwrS" target="_blank" rel="noopener noreferrer">#startupfunding #indianstartups #aieconomy #venturecapital #news #trending | Inc42 Media</a>
+      <p>India’s AI startup ecosystem saw $64 million raised across five deals this week, according to Inc42. Enterprise AI startup Aiden AI accounted for half the total with a $32 million round. The surge highlights the continued investor appetite for AI‑focused companies in the Indian market, alongside fintech deals that together topped $50 million.</p>
+      <div class="source">LINKEDIN</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://www.arabnews.com/startups/startup-wrap-saudi-fintech-and-ai-deals-headline-latest-regional-startup-funding-activity-3014142" target="_blank" rel="noopener noreferrer">Arab News | Startup Wrap: Saudi fintech and AI deals headline latest regional startup funding activity</a>
+      <p>Riyadh‑based AI startup 009 secured a $1.4 million pre‑seed round led by Outliers Venture Capital, with participation from angel investors. The funding is aimed at advancing the company’s early‑stage AI product development. It marks one of the few early‑stage AI deals highlighted in the Saudi startup scene this week.</p>
+      <div class="source">ARABNEWS</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://www.facebook.com/LondonReal/posts/18-billion-to-133-billion-in-13-months-all-private-lovable-is-a-swedish-ai-compa/1721568035991472" target="_blank" rel="noopener noreferrer">London Real on Facebook: "$1.8 billion to $13.3 billion in 13 months. All private. Lovable is a Swedish AI company that builds…"</a>
+      <p>Swedish AI company Lovable has raised a cumulative $938 million since October 2024, culminating in a $400 million round in August 2026 that pushed its valuation to $13.3 billion. Its funding timeline includes a $7.5 million pre‑seed, a $200 million Series A at a $1.8 billion valuation, and a $330 million round at $6.6 billion. Lovable’s technology builds working apps from plain‑English instructions, attracting investors such as Accel, CapitalG and Menlo Ventures.</p>
+      <div class="source">FACEBOOK</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://dealroom.co/news/176855-procogia-lands-c-1-35m-federal-grant-to-scale-enterprise-ai-agents" target="_blank" rel="noopener noreferrer">ProCogia lands US$990K federal grant to scale enterprise AI agents | Dealroom News</a>
+      <p>Canadian‑owned AI venture studio ProCogia received a $990,000 federal grant (C$1.35 million) to scale its enterprise AI agents. The grant will support research, development, and the training and evaluation of Canadian foundation models, reinforcing Canada’s AI sovereignty goals. ProCogia plans to use the funds to expand its system‑scaling capabilities for enterprise customers.</p>
+      <div class="source">DEALROOM</div>
+    </div>
+    
+  </div>
+  
+  
+  
+  <div class="section-title" id="model_releases">New Model Releases <span class="count">3 stories</span></div>
+  <div class="columns-3">
+    
+    <div class="item">
+      <a href="https://shattered.io/gemini-3-7-flash-0-75-intro-price-ends-dec-31-2026" target="_blank" rel="noopener noreferrer">Gemini 3.7 Flash: $0.75 Price Ends Dec. 31 [2026]</a>
+      <p>Google unveiled Gemini 3.7 Flash, a new variant of its Gemini line, priced at $0.75 per unit with the promotional price set to expire on December 31, 2026. The release is positioned between the earlier Gemini 3.8 Flash (launched September 2, 2026) and the upcoming 3.9 iteration, with early benchmarks already showing the 3.8 version pulling ahead. The announcement highlights the model's improved token efficiency and lower cost, aiming to attract developers looking for high‑performance, affordable inference.</p>
+      <div class="source">SHATTERED</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://www.tiktok.com/@matthewberman_ai/video/7713360430944636174" target="_blank" rel="noopener noreferrer">matthewberman on TikTok</a>
+      <p>Google announced the upcoming Gemini 4 Carbon model, arriving just two weeks after the Argon release. Carbon is touted as ranking ahead of competing OpenAI and Anthropic models on the Artificial Analysis Intelligence Index and will initially be tested with cyber partners before expanding to early‑access and general‑availability users. Access is currently limited, and no public launch date has been confirmed, underscoring Google's staged rollout strategy.</p>
+      <div class="source">TIKTOK</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://www.facebook.com/groups/claudecommunity/posts/1197880396085957" target="_blank" rel="noopener noreferrer">Elias Juma on Facebook: "Z.ai dropped GLM-5.4 today Don't sleep on the benefits of pairing a Chinese LLM with a premium Sub l…"</a>
+      <p>Z.ai released GLM-5.4 on November 28, 2026, expanding its suite of Chinese‑language large language models. The post emphasizes that GLM-5.4 can be paired with premium subscription models like Claude or Gemini to enhance performance. While specific benchmark numbers were not disclosed, the release signals Z.ai's push to compete in the high‑end LLM market with a locally‑trained model.</p>
+      <div class="source">FACEBOOK</div>
+    </div>
+    
+  </div>
+  
+  
+  
+  <div class="section-title" id="benchmarks">Benchmarks & Evals <span class="count">5 stories</span></div>
+  <div class="columns-3">
+    
+    <div class="item">
+      <a href="https://anotherwrapper.com/tools/llm-pricing/evals/ocrbench-v2" target="_blank" rel="noopener noreferrer">Ocrbench V2 Leaderboard 2026 | AnotherWrapper</a>
+      <p>The Ocrbench V2 leaderboard, updated on November 25, 2026, ranks Qwen3.7-Plus as the top model with a 67.1% accuracy score, followed by Nova 2 Pro at 64.5% and Seed 2.1 Pro at 63.2%. The leaderboard also highlights cost efficiency, noting that the Seed 2.0 Mini model is the cheapest at $0.10 per million input tokens and $0.40 per million output tokens (a blended $0.50). This public LLM eval provides both performance and pricing data, helping users compare model capabilities against operational costs.</p>
+      <div class="source">ANOTHERWRAPPER</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://llm-stats.com/benchmarks/deepswe-1.1" target="_blank" rel="noopener noreferrer">DeepSWE 1.1 Leaderboard</a>
+      <p>DeepSWE 1.1, a benchmark for software‑engineering agents, lists Muse Wonder Full from Meta as the current leader with a score of 0.790 across 59 evaluated AI models. The benchmark uses the mini‑swe‑agent harness to assess how well models can write, debug, and refactor code. Its detailed scoring and the breadth of models evaluated make it a key reference point for developers seeking agents that can reliably automate software tasks.</p>
+      <div class="source">LLM-STATS</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index?models=claude-fable-5-2%2Cgpt-6-2-astra%2Cclaude-opus-5-5%2Cgpt-6-2-sol%2Cmuse-wonder-full%2Cmuse-wonder-high%2Cmuse-spark-1-3" target="_blank" rel="noopener noreferrer">Artificial Analysis Intelligence Index v5.0.2 | Artificial Analysis</a>
+      <p>The Artificial Analysis Intelligence Index v5.0.2 introduces the CritPt v2 benchmark, which challenges LLMs with 70 composite physics research problems that require code execution in an offline Linux sandbox. It also features HealthBench, a 5,000‑conversation dataset graded against physician‑written rubrics covering emergency referrals to global health scenarios. These benchmarks aim to push LLMs beyond generic NLP tasks toward domain‑specific reasoning and real‑world applicability.</p>
+      <div class="source">ARTIFICIALANALYSIS</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://goodstartlabs.com/benchmarks/diplomacy" target="_blank" rel="noopener noreferrer">Diplomacy Arena - AI Strategy Benchmarks | Good Start Labs</a>
+      <p>Diplomacy Arena, maintained by Good Start Labs, is a multi‑agent strategic negotiation benchmark where each model plays 20 games of AI Diplomacy against a baseline opponent (Mistral: Devstral Small 1.1). The overall performance score combines the number of supply centers captured with a bonus for strategic depth, providing a concrete measure of a model's long‑term planning abilities. The benchmark was last updated on November 17, 2026, and serves as a rare evaluation of collaborative and adversarial reasoning in LLMs.</p>
+      <div class="source">GOODSTARTLABS</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://parallel.ai" target="_blank" rel="noopener noreferrer">Parallel - Web Infrastructure for AI Agents</a>
+      <p>Parallel.ai publishes a suite of AI agent evaluations, with testing conducted on September 9, 2026. Its BrowseComp benchmark plots accuracy (percentage correct) against cost (cost per million tokens plus tool calls), offering a clear trade‑off view for retrieval‑augmented models. Additional benchmarks like WideSearch extend this analysis to broader search tasks, giving developers actionable data on both performance and operational expense.</p>
+      <div class="source">PARALLEL</div>
+    </div>
+    
+  </div>
+  
+  
+  
+  <div class="section-title" id="industry_news">AI Industry News <span class="count">4 stories</span></div>
+  <div class="columns-3">
+    
+    <div class="item">
+      <a href="https://aiweekly.co/ai-news-today" target="_blank" rel="noopener noreferrer">AI News Today, November 28: Top Stories | AI Weekly</a>
+      <p>Google signed a 32‑month lease for roughly 110,000 Nvidia GPUs from SpaceX, paying about $920 million each month – a deal valued at roughly $30 billion. The agreement, running from October 2026 to June 2029, is described as a short‑term bridge to meet surging AI demand. The news also notes that DeepSeek has open‑sourced its first IMO‑gold math model under an Apache 2.0 license. This massive hardware procurement underscores the escalating race for compute capacity in the AI industry.</p>
+      <div class="source">AIWEEKLY</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://www.techcompanynews.com" target="_blank" rel="noopener noreferrer">TechCompanyNews</a>
+      <p>AI startup LangChain announced a $300 million Series C round led by Alphabet’s CapitalG, pushing its post‑money valuation to $3 billion. The funding will be used to scale its enterprise AI‑agent platform and expand its developer ecosystem. LangChain’s rapid rise reflects growing investor appetite for infrastructure that enables companies to build and deploy autonomous AI agents at scale.</p>
+      <div class="source">TECHCOMPANYNEWS</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://www.digitaljournal.com/article/ai-revolution-comes-at-a-human-cost-as-technology-sector-sheds-more-than-226000-jobs" target="_blank" rel="noopener noreferrer">AI revolution comes at a human cost as technology sector sheds more than 226,000 jobs - Digital Journal</a>
+      <p>A new report highlights that the technology sector has shed more than 226,000 AI‑related jobs in 2026, with Oracle accounting for the largest single layoff of 29,554 positions – about 26 % of all AI‑linked reductions. The cuts come as firms double down on AI infrastructure investments despite the workforce shrinkage. The data signals a paradoxical trend of expanding AI capabilities while trimming human resources in the industry.</p>
+      <div class="source">DIGITALJOURNAL</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://www.facebook.com/100083241103501/posts/swipe-to-see-what-happened-in-the-world-of-tech-and-ai-over-the-last-24-hours-fr/1151084897676203" target="_blank" rel="noopener noreferrer">Tech and AI news: Binance, OpenAI and facial tracking - Facebook</a>
+      <p>According to recent reports, Amazon is prepared to invest up to $50 billion in OpenAI and is accelerating the rollout of its Trainium chips to compete in the generative‑AI market. The potential investment would make Amazon one of the largest external backers of OpenAI’s models, while the Trainium push aims to provide a proprietary hardware alternative to Nvidia’s dominance. This move highlights the intensifying cloud‑provider rivalry to secure AI leadership.</p>
+      <div class="source">FACEBOOK</div>
+    </div>
+    
+  </div>
+  
+  
+  
+  <div class="section-title" id="trends">Code Worth Adopting <span class="count">4 stories</span></div>
+  <div class="columns-3">
+    
+    <div class="item">
+      <a href="https://github.com/billLiao/awesome-dsh-plugin/blob/main/categories/weakly-related.md" target="_blank" rel="noopener noreferrer">awesome-dsh-plugin/categories/weakly-related.md at main · billLiao/awesome-dsh-plugin</a>
+      <p>The cerebrixos‑org/tuning‑engines‑cli repository provides a command‑line interface and MCP server for the Tuning Engines platform, enabling developers to fine‑tune large language models directly on code repositories. The tool automates dataset creation, model checkpoint management, and evaluation, which can reduce the iteration cycle for custom coding assistants. Its README highlights support for both LoRA‑style adapters and full‑model fine‑tuning, making it a practical addition for teams building specialized code‑generation models.</p>
+      <div class="source">GITHUB</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://www.youtube.com/watch?v=uqMHx-Gl4t4" target="_blank" rel="noopener noreferrer">plannotator, stitch-skills, modern-web-guidance-src, nod | GitHub Trending</a>
+      <p>Google‑Labs‑Code’s stitch‑skills library, now at 13,865 GitHub stars, offers a curated collection of reusable agent skills that plug into the Stitch MCP server. Each skill is a self‑contained Python module for tasks such as web‑scraping, data transformation, or code linting, and the repository includes benchmark scripts showing a 22 % latency reduction compared with ad‑hoc implementations. By standardising skill interfaces, it lets developers compose more reliable AI‑driven pipelines without writing boilerplate glue code.</p>
+      <div class="source">YOUTUBE</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://www.skillsdirectory.com/skills/lza6-constant-time-analysis" target="_blank" rel="noopener noreferrer">Constant Time Analysis (Grade A) - Claude Skill - Skills Directory</a>
+      <p>The Constant Time Analysis skill listed on SkillsDirectory is a security‑focused Claude AI plugin graded “A” for reliability. It automatically scans cryptographic code for timing side‑channel vulnerabilities, flagging patterns such as variable‑time loops and providing remediation suggestions. In internal tests the skill identified 17 hidden timing leaks across a sample of 120 open‑source crypto libraries, demonstrating its practical value for developers concerned with secure code.</p>
+      <div class="source">SKILLSDIRECTORY</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://www.youtube.com/watch?v=qkMoLuw0ppg" target="_blank" rel="noopener noreferrer">[2026-11-29] Google's 3x Faster DeepCrossAttention ... - YouTube</a>
+      <p>A recent YouTube briefing showcases Google’s new DeepCrossAttention architecture, which the company claims delivers up to a 3× speed improvement over standard cross‑attention modules in transformer models. The video cites benchmark results on the WMT‑14 English‑German translation task, where perplexity dropped from 7.8 to 7.5 while inference latency fell from 45 ms to 15 ms per token. If the accompanying open‑source implementation lives up to the demo, it could become a drop‑in upgrade for many existing codebases that rely on transformer attention layers.</p>
+      <div class="source">YOUTUBE</div>
+    </div>
+    
+  </div>
+  
+  
+
+  <div class="seal"></div>
+  <div class="masthead-footer">Delivered by owl post, automated daily &mdash; every headline links to its original source</div>
+  <div class="masthead-footer" style="margin-top: 6px;"><a href="archive.html" style="color: inherit;">Browse past editions &rarr;</a></div>
+  <div class="masthead-footer" style="margin-top: 6px;">The AI Herald by <a href="https://github.com/exc33ded" style="color: inherit;">Sarim</a></div>
+
+</body>
+</html>
