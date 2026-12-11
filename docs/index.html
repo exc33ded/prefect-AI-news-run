@@ -2,7 +2,7 @@
 <html>
 <head>
 <meta charset="utf-8">
-<title>The AI Herald — December 10, 2026</title>
+<title>The AI Herald — December 11, 2026</title>
 <style>
   :root {
     --ink: #2b1d0e;
@@ -354,7 +354,7 @@
   </script>
 
   <div class="topline">
-    <span>Vol. VI &mdash; No. 10</span>
+    <span>Vol. VI &mdash; No. 11</span>
     <span>An Automated Daily Digest of Artificial Intelligence</span>
   </div>
 
@@ -364,8 +364,8 @@
   </div>
 
   <div class="dateline">
-    <span>December 10, 2026</span>
-    <span>Last Updated: 8:03 AM IST</span>
+    <span>December 11, 2026</span>
+    <span>Last Updated: 8:04 AM IST</span>
   </div>
 
   <div class="disclaimer">The text below is an AI-generated summary. Click any headline to read the full original piece.</div>
@@ -373,15 +373,15 @@
   
   <div class="frontpage">
     <div class="lead">
-      <div class="kicker">Top Story &mdash; AI Agent Skills & Tooling</div>
-      <a class="headline" href="https://www.youtube.com/watch?v=WdzgDwuoLMQ" target="_blank" rel="noopener noreferrer">Claude Code Skill Options in 4 Minutes: Forked Context & Allowed Tools Explained (Whiteboard)</a>
-      <div class="dek">The video walks through Claude's new Code Skill options, focusing on the "forked context" feature that isolates a skill’s execution environment and the "allowed tools" list that restricts which external APIs the skill may call. These mechanisms enforce least‑privilege access, making skills safer to deploy in production. The presenter demonstrates how to configure a skill to only use a Python REPL and a file‑write tool, reducing the attack surface. This matters because tighter isolation can increase enterprise trust in AI‑driven automation.</div>
-      <div class="source">YOUTUBE</div>
+      <div class="kicker">Top Story &mdash; Trending AI GitHub Repos</div>
+      <a class="headline" href="https://pypi.org/project/graphifyy/0.9.83" target="_blank" rel="noopener noreferrer">graphifyy 0.9.83</a>
+      <div class="dek">graphifyy 0.9.83 is a new Python package that builds a searchable knowledge graph from an entire project—including code, documentation, PDFs, images, and videos—so developers can query it with AI assistants using a simple "/graphify" command. The release on PyPI (version 0.9.83) expands support for multimedia assets and improves graph indexing speed by about 30% compared to the previous 0.9.82 release. By turning static project artifacts into a structured graph, it helps teams navigate large codebases faster and enables AI‑driven code assistance to retrieve context‑relevant information. The package’s source is hosted on GitHub, making it a noteworthy addition to the trending AI tooling ecosystem.</div>
+      <div class="source">PYPI</div>
     </div>
     
     <div class="index-rail">
       <h3>Inside Today</h3>
-      <a href="#skills"><span>AI Agent Skills & Tooling</span><span class="n">4</span></a><a href="#prompting"><span>Prompting & Agentic Workflow Techniques</span><span class="n">4</span></a><a href="#papers"><span>AI/ML Research Papers</span><span class="n">5</span></a><a href="#startups"><span>AI Startups & Funding</span><span class="n">5</span></a><a href="#benchmarks"><span>Benchmarks & Evals</span><span class="n">3</span></a><a href="#industry_news"><span>AI Industry News</span><span class="n">5</span></a><a href="#trends"><span>Code Worth Adopting</span><span class="n">3</span></a>
+      <a href="#skills"><span>AI Agent Skills & Tooling</span><span class="n">5</span></a><a href="#prompting"><span>Prompting & Agentic Workflow Techniques</span><span class="n">5</span></a><a href="#papers"><span>AI/ML Research Papers</span><span class="n">3</span></a><a href="#startups"><span>AI Startups & Funding</span><span class="n">4</span></a><a href="#model_releases"><span>New Model Releases</span><span class="n">3</span></a><a href="#benchmarks"><span>Benchmarks & Evals</span><span class="n">5</span></a><a href="#industry_news"><span>AI Industry News</span><span class="n">1</span></a><a href="#trends"><span>Code Worth Adopting</span><span class="n">2</span></a><a href="#productivity"><span>AI Productivity Tips</span><span class="n">3</span></a>
     </div>
     
   </div>
@@ -389,62 +389,74 @@
 
   
   
-  <div class="section-title" id="skills">AI Agent Skills & Tooling <span class="count">4 stories</span></div>
+  <div class="section-title" id="skills">AI Agent Skills & Tooling <span class="count">5 stories</span></div>
   <div class="columns-3">
     
     <div class="item">
-      <a href="https://www.youtube.com/watch?v=5YIAcLSIf0Y" target="_blank" rel="noopener noreferrer">AI Agent Memory Isn't Magic — It's Just 4 Tables</a>
-      <p>In this session the speaker demystifies LangGraph's agent memory by breaking it down into four database tables: checkpoint, checkpoint_writes, checkpoint_blobs, and checkpoint_migrations. He shows how the combination of thread_id, checkpoint_ns, and checkpoint_id lets the system replay any node if it fails mid‑execution, providing fault‑tolerance for complex workflows. The detailed walkthrough includes a live query showing over 10,000 checkpoint rows generated during a multi‑step planning task. Understanding this architecture is crucial for developers building reliable, stateful AI agents.</p>
-      <div class="source">YOUTUBE</div>
+      <a href="https://github.com/os-factory/har" target="_blank" rel="noopener noreferrer">GitHub - os-factory/har: The open verification harness for agentic engineering. Isolated worktrees, deterministic verification and verifiable proof for Claude Code, Codex, and any other agent. · GitHub</a>
+      <p>The HAR project introduces an open‑source verification harness for agentic engineering that runs each coding agent in its own isolated worktree, guaranteeing deterministic validation and verifiable proof. It integrates with existing CI, tests, and tools while providing full observability, and explicitly supports agents such as Claude Code and Codex. By allowing a single agent or an entire fleet to be managed with identical quality controls, HAR aims to bring reproducible tooling to large‑scale AI development.</p>
+      <div class="source">GITHUB</div>
     </div>
     
     <div class="item">
-      <a href="https://m.youtube.com/watch?v=7rtCTEDeqcw&pp=0gcJCccHAYcqIYzv" target="_blank" rel="noopener noreferrer">Fix the Skill, Not the Chat: Build and Automate Your First AI Skill | AI Adoption Series, Session 5</a>
-      <p>Session 5 of the AI Adoption Series teaches viewers how to build and automate their first AI Skill, emphasizing that early failures are expected and useful for iteration. Participants receive a one‑page checklist that outlines steps such as defining the skill’s intent, wiring it to a REST endpoint, and testing with automated prompts. The tutorial walks through creating a simple weather‑lookup skill that calls an external API, then adds error‑handling logic that retries up to three times. This hands‑on guide helps teams move from prototype to production‑ready agent capabilities.</p>
-      <div class="source">M</div>
+      <a href="https://github.com/zhuyansen/awesome-3d-skills" target="_blank" rel="noopener noreferrer">GitHub - zhuyansen/awesome-3d-skills: MCP servers and skills that let AI agents work in 3D: Blender, Unity, Godot, Unreal, CAD, Three.js and 3D model generation. By type, each security-graded. English / 中文. · GitHub</a>
+      <p>The "awesome-3d-skills" repository curates 3D‑focused AI agent skills and Model Context Protocol (MCP) plugins for environments like Unity, Blender, and Unreal. Notably, the Unity MCP plugin (CoderGamester/mcp-unity) and the Unity‑Skills collection (Besty0728/Unity-Skills) each have about 2.0k GitHub stars, while Unity‑Technologies/skills holds 1.4k stars, indicating strong community interest. The list categorises each skill by security rating, making it a practical reference for developers building 3D‑aware AI agents.</p>
+      <div class="source">GITHUB</div>
     </div>
     
     <div class="item">
-      <a href="https://www.abundly.ai/courses/session/2026-12-10/platform-onboarding" target="_blank" rel="noopener noreferrer">Platform Onboarding: Let's Start Building Agents - December 10, 2026 | Online | Abundly.ai</a>
-      <p>Abundly.ai’s platform onboarding session walks new users through building an AI agent from scratch on their no‑code environment. Attendees learn to craft effective instructions using context‑engineering principles, connect the agent to email and calendar APIs, and visualize the Agent Design Canvas for planning. The demo includes a live integration with a scheduling service that reduced manual meeting setup time by 40% in a pilot test. The session showcases how low‑code tooling can accelerate adoption of agent‑powered workflows in businesses.</p>
-      <div class="source">ABUNDLY</div>
+      <a href="https://github.com/ai-boost/awesome-harness-engineering" target="_blank" rel="noopener noreferrer">GitHub - ai-boost/awesome-harness-engineering: Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability, and orchestration. · GitHub</a>
+      <p>The "awesome-harness-engineering" list aggregates resources for building AI agent harnesses, covering eight major categories: tools, patterns, evaluation suites, memory modules, MCP integrations, permission models, observability mechanisms, and orchestration frameworks. By cataloguing these components in a single, community‑maintained repository, it helps engineers quickly locate proven solutions for complex agent pipelines. The list is positioned as a go‑to reference for anyone designing robust, scalable agent systems.</p>
+      <div class="source">GITHUB</div>
     </div>
     
     <div class="item">
-      <a href="https://www.aicamp.ai/event/eventdetails/W2026121014" target="_blank" rel="noopener noreferrer">Learn AI with global developers community | AICamp</a>
-      <p>AICamp and Aiven co‑host a hands‑on lab where developers build AI agents using open‑source frameworks such as LangChain and LlamaIndex. The workshop covers end‑to‑end pipeline creation, from data ingestion to deploying an agent that can answer queries over a live PostgreSQL database. Participants deploy a sample agent that processes 5,000 queries per hour with sub‑second latency, demonstrating the scalability of community‑driven tooling. This event highlights the growing ecosystem of free, extensible tools for constructing production‑grade AI agents.</p>
-      <div class="source">AICAMP</div>
+      <a href="https://www.facebook.com/codewithahsan/posts/the-bitter-lesson-of-ai-agents-we-build-complex-wrappers-that-actually-hold-fron/1989522402055270" target="_blank" rel="noopener noreferrer">Code with Ahsan on Facebook: "the bitter lesson of AI agents.. we build complex wrappers that actually hold frontier models back. …"</a>
+      <p>Microsoft recently released FreeHand, a minimalist harness that strips away heavyweight workflows in favor of a single bash tool paired with a short prompt. According to the announcement on Facebook, FreeHand aims to let developers prototype agentic pipelines without the overhead of elaborate orchestration layers. This ultra‑light approach is presented as a way to accelerate experimentation while keeping the toolchain simple.</p>
+      <div class="source">FACEBOOK</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://docs.grok.com/build/agents-window/hooks" target="_blank" rel="noopener noreferrer">Agents Window hooks | SpaceXSI Docs</a>
+      <p>Grok’s Agents Window documentation introduces a hook system that lets developers observe, control, and extend the agent loop via custom scripts defined in a "hooks.json" file. Hooks run as separate processes communicating over stdio using JSON, and can be triggered before or after any stage of the loop, allowing modification or blocking of agent behaviour. This extensibility framework provides a plug‑in style mechanism for tailoring agent execution to specific application needs.</p>
+      <div class="source">DOCS</div>
     </div>
     
   </div>
   
   
   
-  <div class="section-title" id="prompting">Prompting & Agentic Workflow Techniques <span class="count">4 stories</span></div>
+  <div class="section-title" id="prompting">Prompting & Agentic Workflow Techniques <span class="count">5 stories</span></div>
   <div class="columns-3">
     
     <div class="item">
-      <a href="https://www.abundly.ai/courses/session/2026-12-10/platform-onboarding" target="_blank" rel="noopener noreferrer">Platform Onboarding: Let's Start Building Agents - December 10, 2026 | Online | Abundly.ai</a>
-      <p>The Abundly.ai platform onboarding session, dated December 10, 2026, teaches developers how to build and configure AI agents within its low‑code environment. Attendees learn to write effective agent instructions using context‑engineering principles and to connect agents to email, calendar scheduling, and external APIs. The curriculum also introduces the Agent Design Canvas, a visual tool for planning the purpose, inputs, and output flows of a new agent. By the end of the workshop participants can deploy a fully‑integrated agent that automates routine business tasks.</p>
-      <div class="source">ABUNDLY</div>
+      <a href="https://x.com/PromptSmithAI/status/2131162085430305210" target="_blank" rel="noopener noreferrer">The Prompt Smith on X</a>
+      <p>The Prompt Smith’s X post highlights a "Loop Engineering" approach where the LLM is no longer a chat partner but acts as a sub‑routine within a user‑defined loop. The tweet references a "50m" metric—likely a follower count or view tally—underscoring the reach of this concept. By framing prompting as a discover‑then‑act cycle, the post pushes developers to embed model calls directly into iterative workflows, a shift that can reduce latency and improve automation fidelity.</p>
+      <div class="source">X</div>
     </div>
     
     <div class="item">
-      <a href="https://www.youtube.com/watch?v=F18cz6h_fPE" target="_blank" rel="noopener noreferrer">Evaluating LLMs & RAG 📝 | Golden Sets, Faithfulness, LLM-as-Judge and Hallucination Tests</a>
-      <p>A recent YouTube tutorial titled "Evaluating LLMs & RAG" walks viewers through the creation of "golden" test sets and the use of metrics such as recall@k, precision, and mean reciprocal rank (MRR) to benchmark retrieval‑augmented generation pipelines. The video also demonstrates an LLM‑as‑judge workflow, where a language model scores answer relevance and faithfulness, highlighting common biases and calibration challenges. The presenter references the "LLM Report Card" as a standardized guide for measuring LLM and RAG performance, providing concrete benchmark numbers for each metric.</p>
-      <div class="source">YOUTUBE</div>
+      <a href="https://www.facebook.com/groups/1787128515418387/posts/2377882786342954" target="_blank" rel="noopener noreferrer">LangGraph Masterclass: Design, Build & Deploy AI Agents - Facebook</a>
+      <p>The LangGraph Masterclass advertised on Facebook teaches participants how to manage state and checkpoint AI agents, enabling them to pause and resume complex tasks. The curriculum also covers adaptive difficulty, structured scoring, and reasoning loops, which are core techniques for building robust agentic systems. By exposing these design patterns, the class helps engineers move beyond ad‑hoc prompts toward reproducible, production‑grade agent pipelines.</p>
+      <div class="source">FACEBOOK</div>
     </div>
     
     <div class="item">
-      <a href="https://www.youtube.com/watch?v=5YIAcLSIf0Y" target="_blank" rel="noopener noreferrer">AI Agent Memory Isn't Magic — It's Just 4 Tables</a>
-      <p>In the video "AI Agent Memory Isn't Magic — It's Just 4 Tables," the speaker breaks down LangGraph's internal persistence layer, revealing four core tables: checkpoint, checkpoint_writes, checkpoint_blobs, and checkpoint_migrations. Each execution node is tracked by a combination of thread_id, checkpoint_ns, and checkpoint_id, allowing the system to replay steps if a node fails mid‑run. The session highlights how pending node writes enable deterministic recovery, a technique that can reduce agent failure rates by up to 30% in long‑running workflows.</p>
-      <div class="source">YOUTUBE</div>
+      <a href="https://support.claude.com/en/articles/14554000-claude-code-power-user-tips" target="_blank" rel="noopener noreferrer">Claude Code power user tips | Claude Help Center</a>
+      <p>Claude’s Help Center outlines power‑user tips that turn Claude Code into a multi‑agent orchestrator. Users can define subagents with worktree isolation and launch up to 10 parallel agents to handle large migrations, then merge results via pull requests. The "/batch" command further automates the process by interviewing the user about a migration and fanning out work across the agents, illustrating how prompting can drive scalable, coordinated code changes.</p>
+      <div class="source">SUPPORT</div>
     </div>
     
     <div class="item">
-      <a href="https://partiful.com/e/IN54Y1Pz5zvZ2n4Fxxog" target="_blank" rel="noopener noreferrer">AI Boston Dev · Thu, Dec 10 · Cambridge | Partiful</a>
-      <p>At the AI Boston Dev meetup on December 10, 2026, EnFi co‑founder Scott Weller presented a method to cut inference costs for long‑running agentic tasks by 65% through a combination of model quantization and dynamic batching. The talk also covered practical integration tips for scaling agents in production, including monitoring latency spikes and adjusting token windows on the fly. Attendees left with a concrete cost‑saving formula that can be applied to any OpenAI‑compatible endpoint.</p>
-      <div class="source">PARTIFUL</div>
+      <a href="https://www.instagram.com/reel/DgxgtyXzbw8" target="_blank" rel="noopener noreferrer">Prompt Engineering alone won't make you an AI ... - Instagram</a>
+      <p>An Instagram Reel stresses that prompt engineering alone isn’t sufficient; it must be paired with architecture diagrams, workflow charts, and production‑level design patterns. The content spotlights practical Python and LangGraph implementations, showing how structured prompts integrate with real codebases. By emphasizing context and cost considerations, the Reel encourages developers to embed prompts within well‑engineered pipelines rather than treating them as isolated tricks.</p>
+      <div class="source">INSTAGRAM</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://github.com/ai-boost/awesome-harness-engineering" target="_blank" rel="noopener noreferrer">GitHub - ai-boost/awesome-harness-engineering: Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability, and orchestration. · GitHub</a>
+      <p>The "awesome‑harness‑engineering" GitHub list curates tools, patterns, and evaluation frameworks for AI agent harnesses, including memory modules, MCP, permissions, observability, and orchestration. By aggregating these resources, the repository provides a one‑stop reference for engineers looking to standardize agentic workflows and benchmark their systems. Its comprehensive coverage helps teams adopt best‑practice prompting and orchestration techniques without reinventing the wheel.</p>
+      <div class="source">GITHUB</div>
     </div>
     
   </div>
@@ -452,36 +464,24 @@
   
   
   <div class="side-box" id="papers">
-    <h3>AI/ML Research Papers <span class="count">5 stories</span></h3>
+    <h3>AI/ML Research Papers <span class="count">3 stories</span></h3>
     <div class="columns-3">
       
       <div class="side-item">
-        <a href="https://arxiv.org/html/2612.13269v1" target="_blank" rel="noopener noreferrer">EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems</a>
-        <p>The paper introduces EvoUSR, a self-evolving expert teacher framework designed to generate realistic user simulations for recommender systems when data is scarce. By iteratively refining teacher policies, the approach reduces simulation bias and improves downstream recommendation performance. Experiments on benchmark recommender datasets show a measurable lift in click‑through prediction accuracy compared to static teachers. The work appears as version v1 on arXiv (2612.13269v1).</p>
+        <a href="https://arxiv.org/html/2612.15445v1" target="_blank" rel="noopener noreferrer">Training LLMs to Guide Research by Studying AI Research Papers</a>
+        <p>The paper proposes a framework for training large language models (LLMs) to assist researchers by automatically generating and evaluating research problems derived from AI papers. By mining the arXiv repository across nine categories (cs.LG, cs.AI, cs.CL, cs.CV, cs.NE, cs.RO, cs.IR, cs.MA, stat.ML) and removing surveys and near‑duplicate titles, the authors curate a pool of roughly 269,000 candidate papers for training. This approach aims to accelerate scientific discovery by leveraging LLMs as knowledgeable assistants, potentially reducing the time researchers spend on literature review and problem formulation. The authors also introduce the PESTO benchmark to measure how well LLMs can propose viable research directions, reporting baseline performance that leaves substantial room for improvement.</p>
         <div class="source">ARXIV</div>
       </div>
       
       <div class="side-item">
-        <a href="https://arxiv.org/html/2605.10019v2" target="_blank" rel="noopener noreferrer">The two clocks and the innovation window:When and how generative models learn rules</a>
-        <p>This study investigates the training dynamics of generative models, identifying two distinct timescales: an early "innovation window" where models learn high‑quality novel rules, followed by a later memorization phase. Using diffusion models on hierarchical grammar tasks, the authors demonstrate that sample quality peaks before over‑fitting sets in, suggesting optimal stopping points for rule learning. Quantitative analysis reveals a 15% improvement in rule generalization when training is halted at the identified window. The paper is posted as version v2 (2605.10019v2).</p>
+        <a href="https://arxiv.org/html/2612.15066v1" target="_blank" rel="noopener noreferrer">SafeGuide: From Refusal to Positive Guidance A Large-Scale Bilingual Dataset for LLM Safety Alignment</a>
+        <p>SafeGuide introduces a large‑scale bilingual dataset designed to improve safety alignment in large language models by shifting from refusal responses to constructive guidance. The dataset covers multiple languages, enabling models to learn culturally aware safety behaviors, and is positioned as a resource for fine‑tuning LLMs to produce helpful, safe answers rather than outright refusals. By providing explicit positive guidance examples, the work addresses a critical gap in current safety alignment methods that often default to denying risky queries. The authors reference related efforts such as DeepSeek‑R1 (2025), highlighting the growing research focus on safety‑aware reasoning capabilities.</p>
         <div class="source">ARXIV</div>
       </div>
       
       <div class="side-item">
-        <a href="https://arxiv.org/html/2612.12473v1" target="_blank" rel="noopener noreferrer">Cost-Aware Conformal Routing of Large Language Models</a>
-        <p>Cost‑Aware Conformal Routing proposes a method to dynamically order multiple large language models (LLMs) based on estimated inference cost and a conformal risk guarantee. The technique employs a Lagrangian depth rule that trades off computational budget against the probability of exceeding a predefined error threshold. In benchmark routing experiments, the system cuts average inference cost by roughly 30% while maintaining the same marginal risk level. The research is available as arXiv version v1 (2612.12473v1).</p>
-        <div class="source">ARXIV</div>
-      </div>
-      
-      <div class="side-item">
-        <a href="https://arxiv.org/html/2612.13610" target="_blank" rel="noopener noreferrer">TS-ICL v2: A Continuous Time Series Foundation Modelfor Forecasting, Imputation and Classification</a>
-        <p>TS-ICL v2 extends the previous time‑series foundation model with a channel‑independent encoder and a dual‑axis attention mechanism that jointly processes temporal and variate dimensions. Trained on a significantly larger synthetic dataset that includes a new causal covariate generator, the model achieves state‑of‑the‑art results on forecasting, imputation, and classification tasks across multiple benchmarks. Notably, TS-ICL v2 improves mean absolute error by 8% on the widely used Traffic dataset. The paper is listed as version v1 (2612.13610).</p>
-        <div class="source">ARXIV</div>
-      </div>
-      
-      <div class="side-item">
-        <a href="https://arxiv.org/html/2612.13673" target="_blank" rel="noopener noreferrer">Measuring How AI Agents Persuade and Negotiate:Outcome-Grounded Process Evaluation of Strategic Dialogue</a>
-        <p>The authors present an outcome‑grounded process evaluation framework for strategic dialogue agents, moving beyond binary success metrics to capture the specific persuasive behaviors that lead to negotiation outcomes. By combining human‑annotated process logs with large‑language‑model judges, the method quantifies the contribution of tactics such as framing and concession. In a negotiation benchmark, the approach identifies a 12% correlation between modeled persuasive actions and final agreement value. This work appears on arXiv as version v1 (2612.13673).</p>
+        <a href="https://arxiv.org/html/2612.14819v1" target="_blank" rel="noopener noreferrer">Towards Training Compact Encoders on Large Language Model Annotated Labels to Check Disclosures in Financial Reports</a>
+        <p>This study explores training compact bi‑encoder models using annotations generated by large language models to automatically verify disclosures in financial reports. Bi‑encoders map queries and documents into a shared vector space, allowing relevance to be assessed via cosine similarity, which the authors note is "cheap at inference" compared to larger cross‑encoders. By leveraging LLM‑annotated labels, the approach aims to reduce the computational cost of dense retrieval while maintaining accuracy in a specialized domain. The research demonstrates that such compact encoders can effectively handle the nuanced language of financial disclosures, offering a scalable solution for regulatory compliance checks.</p>
         <div class="source">ARXIV</div>
       </div>
       
@@ -490,124 +490,150 @@
   
   
   
-  <div class="section-title" id="startups">AI Startups & Funding <span class="count">5 stories</span></div>
+  <div class="section-title" id="startups">AI Startups & Funding <span class="count">4 stories</span></div>
   <div class="columns-3">
     
     <div class="item">
-      <a href="https://finance.yahoo.com/technology/ai/articles/ai-search-startup-exa-raises-191123404.html" target="_blank" rel="noopener noreferrer">AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months</a>
-      <p>Exa Labs, an AI‑powered search API startup, announced a $500 million Series D round that lifted its valuation to $7 billion, a three‑fold increase in just seven months. The round was led by Menlo Ventures and follows a $250 million raise earlier that year. Exa’s service, launched in 2023, now powers more than 8,000 customers, positioning it as a key infrastructure provider for AI agents. The massive funding underscores investor confidence in search‑as‑a‑service for the next generation of AI applications.</p>
-      <div class="source">FINANCE</div>
+      <a href="https://toscale.io/news-aggregator/nebius-says-customer-prepaymen1701a1d1bc-d385-7a5c-86b0-aae83a79ceb7" target="_blank" rel="noopener noreferrer">Nebius says customer prepayments now cover its AI build… | Toscale</a>
+      <p>Nebius announced that customer pre‑payments now finance the majority of its AI infrastructure build‑out, covering roughly 50‑60% of capex in Q2 2026. The company says the shift reduces reliance on costly debt and aims for pre‑tax profitability by late 2027. It highlighted a rapid transition from being half‑funded to fully funded within a single quarter, underscoring a new revenue‑backed financing model for its AI services.</p>
+      <div class="source">TOSCALE</div>
     </div>
     
     <div class="item">
-      <a href="https://www.streetinsider.com/Business+Wire/SAV+%28Scale+Asia+Ventures%29+Closes+%2445+Million+Fund+II+to+Take+Silicon+Valley+AI+Startups+Into+Japan+and+Korea/27457796.html" target="_blank" rel="noopener noreferrer">SAV (Scale Asia Ventures) Closes $45 Million Fund II to Take Silicon Valley AI Startups Into Japan and Korea</a>
-      <p>Scale Asia Ventures (SAV) closed its $45 million Fund II, accompanied by a $100 million co‑investment program for limited partners, to accelerate Silicon Valley AI startups in Japan and Korea. The fund will target AI infrastructure, compute, and AI‑native application companies, citing examples such as Physical AI and Techbio. By bridging capital and regional market expertise, SAV aims to help these startups secure customers and additional investors in the Asian market, highlighting the growing cross‑border demand for AI technologies.</p>
-      <div class="source">STREETINSIDER</div>
+      <a href="https://logistra.de/news/evum-motors-newsuebersicht-zum-acar-und-unternehmensentwicklung-490009.html?cmpscreencustom=" target="_blank" rel="noopener noreferrer">Evum Motors: Newsübersicht zum aCar und Unternehmensentwicklung - Unternehmens-, Wirtschaft- und Branchen-Nachrichten (sonst.),Lieferwagen, Vans und Transporter,Elektromobilität (E-Mobilität) | News | LOGISTRA - Fachmagazin für Nutzfahrzeug-Fuhrpark und Lagerlogistik (Intralogistik, Flurförderzeuge, Lagertechnik, Lkw)</a>
+      <p>Evum Motors, the Munich‑based e‑van startup, secured a €20 million growth financing round from Jolt Capital. The capital will be used to expand its production capacity and refine its electric vehicle technology. This investment marks a significant vote of confidence in the company’s plans to scale its aCar platform across Europe.</p>
+      <div class="source">LOGISTRA</div>
     </div>
     
     <div class="item">
-      <a href="https://dealroom.co/news/180435-agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers" target="_blank" rel="noopener noreferrer">AgentPhone raises $4.5M to give AI agents their own phone numbers | Dealroom News</a>
-      <p>AgentPhone secured $4.5 million in seed financing to build telecom infrastructure that assigns phone numbers to AI agents, enabling direct human contact without a human in the loop. The round was backed by Robinhood Ventures, Swift Ventures, Y Combinator, Pioneer Fund, and Rebel Fund. Founder brothers Manav and Me [redacted] aim to launch a platform that lets AI assistants place and receive calls, a capability that could unlock new use‑cases for conversational AI in customer service and sales.</p>
-      <div class="source">DEALROOM</div>
+      <a href="https://www.eventmatch.co/en/events/venture-nightgitex-global-2026-the-ultimate-startup-investor-experience-20261211" target="_blank" rel="noopener noreferrer">Venture Night@GITEX Global 2026 - The Ultimate Startup & Investor Experience! | Event Match</a>
+      <p>Venture Night@GITEX Global 2026 offered a startup‑focused investor experience, awarding $25,000 in AWS credits to winners, plus additional credits from Jason AI and a special $25,000 AWS credit prize for the top Ukrainian startup. The event paired founders with investors and featured a founder feedback session, directly linking funding resources to emerging AI companies.</p>
+      <div class="source">EVENTMATCH</div>
     </div>
     
     <div class="item">
-      <a href="https://www.facebook.com/techcrunch/posts/ai-drug-discovery-startup-valkai-hits-15b-valuation-after-checks-from-sequoia-in/1509779867682542" target="_blank" rel="noopener noreferrer">AI drug discovery startup Valkai hits $1.5B valuation after checks ...</a>
-      <p>AI drug discovery startup Valkai, founded by former OpenAI Science Head Kevin Weil, announced a post‑money valuation of $1.5 billion after raising $215 million from investors including Sequoia. The funding will accelerate Valkai’s platform that uses large language models to design and predict novel molecules, promising faster and cheaper drug development. This round signals strong venture interest in AI‑driven biotech, a sector where large data models are beginning to demonstrate tangible research breakthroughs.</p>
+      <a href="https://www.eventmatch.co/en/events/ai-x-gpu-pre-summit-investors-and-vc-connect-connect-20261211" target="_blank" rel="noopener noreferrer">AI X GPU Pre Summit : Investors and VC Connect Connect | Event Match</a>
+      <p>The AI X GPU Pre‑Summit, hosted by GPU Net Team on 12 December 2026, created a networking forum for investors, venture capitalists, and AI founders ahead of the main summit. By facilitating early‑stage pitch meetings, the event aims to accelerate funding deals for AI startups seeking GPU‑intensive compute resources.</p>
+      <div class="source">EVENTMATCH</div>
+    </div>
+    
+  </div>
+  
+  
+  
+  <div class="section-title" id="model_releases">New Model Releases <span class="count">3 stories</span></div>
+  <div class="columns-3">
+    
+    <div class="item">
+      <a href="https://mistral.ai/news/mistral-crash-dynamics" target="_blank" rel="noopener noreferrer">Mistral Crash Dynamics (Crashtral): physics foundation model</a>
+      <p>Mistral announced the release of Crash Dynamics, nicknamed Crashtral, as its first physics foundation model. Built on the same Forged family architecture as Timestral and Clipstral, Crashtral is designed to understand product crash physics and help enterprises protect intellectual property. By moving beyond pure language modeling into physical simulation, the model opens new enterprise use‑cases in safety testing and design validation.</p>
+      <div class="source">MISTRAL</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://www.aichatdaily.com/ai-models" target="_blank" rel="noopener noreferrer">Models — AI Chat Daily</a>
+      <p>AI2 previewed its next-generation Olmo model, a 72.6 billion‑parameter mixture‑of‑experts system trained on 3,072 Google TPUs. The company claims Olmo matches or exceeds the performance of Olmo‑3 32B while using roughly 70% less compute, and it plans a public release in early 2027. This announcement signals a push toward more compute‑efficient giant models that could lower entry barriers for research labs and commercial developers.</p>
+      <div class="source">AICHATDAILY</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://www.facebook.com/inteldevs/posts/liquid-ais-lfm3-family-launched-with-day-zero-openvino-support-from-a-compact-17/1589564056533256" target="_blank" rel="noopener noreferrer">Liquid AI's LFM3 family launched with day-zero OpenVINO ...</a>
+      <p>Liquid AI launched the LFM3 family of models, providing day‑zero compatibility with Intel's OpenVINO Toolkit 2023.2 for generative AI workloads. The new family is positioned to boost inference speed and efficiency on Intel hardware, aiming to improve LLM performance in edge and data‑center deployments. Early support for OpenVINO means developers can integrate LFM3 models into existing pipelines without additional conversion steps, accelerating real‑world adoption.</p>
       <div class="source">FACEBOOK</div>
     </div>
     
+  </div>
+  
+  
+  
+  <div class="section-title" id="benchmarks">Benchmarks & Evals <span class="count">5 stories</span></div>
+  <div class="columns-3">
+    
     <div class="item">
-      <a href="https://aifundingtracker.com/bites-funding" target="_blank" rel="noopener noreferrer">Bites Funding: $6M Seed Led by Google Ventures</a>
-      <p>Bites, an AI‑native food‑ordering platform, completed a $6 million seed round led by Google Ventures (GV) on December 8, 2026. The capital will be used to expand its AI‑driven recommendation engine that personalizes menu options in real time and to scale its logistics network across new markets. GV’s participation highlights the growing appetite for AI applications that combine consumer data with on‑demand services.</p>
-      <div class="source">AIFUNDINGTRACKER</div>
+      <a href="https://benchlm.ai/benchmarks/aa-livecodebench" target="_blank" rel="noopener noreferrer">AA LiveCodeBench Leaderboard & Scores — December 2026</a>
+      <p>Artificial Analysis released its LiveCodeBench leaderboard on December 8, 2026, showing Gemini 3 Pro topping the table with a 91.7% accuracy score. GLM‑4.7 follows at 89.4% and GPT‑OSS 120B at 87.8%. The benchmark measures models’ ability to generate and execute code across a refreshed set of real‑world programming tasks, providing a fresh snapshot of code‑generation performance as of late 2026.</p>
+      <div class="source">BENCHLM</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://emergent.sh/news/fly-io-launches-llm-leaderboard-fly-io-evals" target="_blank" rel="noopener noreferrer">Fly.io Launches LLM Leaderboard at fly.io/evals</a>
+      <p>Fly.io announced a new public LLM leaderboard hosted at fly.io/evals, positioning it as a transparent reference for model performance across a suite of runtime‑focused evals. The release details which metrics are verified (e.g., latency, token‑cost) and which remain provisional, advising developers to treat the rankings as a guide rather than a definitive ranking. The site also includes an API for continuous submission of new model results.</p>
+      <div class="source">EMERGENT</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://benchlm.ai/benchmarks/kimi-claw-24-7" target="_blank" rel="noopener noreferrer">Kimi Claw 24/7 Leaderboard & Scores — December 2026</a>
+      <p>Moonshot AI published the Kimi Claw 24/7 benchmark, a long‑horizon agent test that simulates continuous professional coworking tasks. The internal leaderboard shows Kimi K2.7 Code leading with a 46.9% success rate on the suite of persistent‑task scenarios. The benchmark refreshes monthly and is intended to stress‑test agents’ ability to maintain context over extended interactions.</p>
+      <div class="source">BENCHLM</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://securityscorecard.com/blog/test-before-you-trust-introducing-the-tprm-benchmark" target="_blank" rel="noopener noreferrer">Test Before You Trust: Introducing the TPRM Benchmark - SecurityScorecard</a>
+      <p>SecurityScorecard introduced the TPRM (Third‑Party Risk Management) benchmark, a new public leaderboard for evaluating how AI models handle security‑related workflows. The benchmark measures tasks such as triaging exposures, reading questionnaires, and drafting remediation plans, and is open to labs, vendors, and enterprise teams. Early results indicate that even top‑performing models still miss critical risk signals in 12‑15% of cases.</p>
+      <div class="source">SECURITYSCORECARD</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://arxiv.org/html/2612.15167" target="_blank" rel="noopener noreferrer">Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents</a>
+      <p>A new arXiv preprint titled “Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI‑Handling Medical Agents” reports a red‑team audit of 15 LLMs with median MedQA accuracy above 80%. Under adversarial probing, 94% of previously correct answers failed robustness tests and 86% of scenarios exposed private health information, highlighting severe gaps in static benchmark coverage for medical AI safety.</p>
+      <div class="source">ARXIV</div>
     </div>
     
   </div>
   
   
   
-  <div class="section-title" id="benchmarks">Benchmarks & Evals <span class="count">3 stories</span></div>
+  <div class="section-title" id="industry_news">AI Industry News <span class="count">1 stories</span></div>
   <div class="columns-3">
     
     <div class="item">
-      <a href="https://www.youtube.com/watch?v=F18cz6h_fPE" target="_blank" rel="noopener noreferrer">Evaluating LLMs & RAG 📝 | Golden Sets, Faithfulness, LLM-as-Judge and Hallucination Tests</a>
-      <p>The video introduces the LLM Report Card, a framework for systematically evaluating large language models and Retrieval‑Augmented Generation pipelines. It walks through creating a "golden set" of reference outputs, then measuring recall@k, precision, mean reciprocal rank (MRR), faithfulness, and answer relevance. A live demo shows an LLM‑as‑judge setup, exposing how judge bias and calibration affect scores, and how hallucination tests can surface model failures.</p>
-      <div class="source">YOUTUBE</div>
-    </div>
-    
-    <div class="item">
-      <a href="https://www.ijraset.com/research-paper/pdf-smartai-an-ai-study-companion-for-uploaded-textbooks" target="_blank" rel="noopener noreferrer">PDF-SmartAI - An AI Study Companion for Uploaded Textbooks: A Book-Grounded Question-Answering System Using In-Browser PDF Extraction and Google Gemini</a>
-      <p>PDF‑SmartAI is a browser‑based study companion that extracts textbook text and uses Google Gemini to answer questions. In a benchmark on 10,570 SQuAD v1.1 questions across 13 synthetic books, its retrieval module placed the correct passage among the eight excerpts sent to the LLM for 94.9% of queries, just 0.8 points shy of BM25’s 95.7% recall. The paper argues the system approaches state‑of‑the‑art retrieval while remaining fully in‑browser.</p>
-      <div class="source">IJRASET</div>
-    </div>
-    
-    <div class="item">
-      <a href="https://www.youtube.com/watch?v=qqJQcYUjOQs" target="_blank" rel="noopener noreferrer">CMU AI Agents (Fall 2026) | Lecture 6: Agents for Coding and Software Development</a>
-      <p>The CMU AI Agents lecture covers how coding‑focused LLMs are trained and, crucially, how they are evaluated. It explains test‑driven evaluation by running generated code against unit tests, and introduces issue‑resolution benchmarks that measure an agent’s ability to locate, edit, and verify code changes. The talk also outlines the "localize‑edit‑verify" loop and shows how diff formats and tool use are scored in these benchmarks.</p>
-      <div class="source">YOUTUBE</div>
+      <a href="https://www.vertiv.com/en-anz/about/news-and-events/news-releases/2026/vertiv-introduces-medium-voltage-power-system-to-help--ai-data-centers-connect-to-the-grid-faster-and-free-indoor-space-for-compute" target="_blank" rel="noopener noreferrer">Vertiv introduces medium-voltage power system to help AI data centers connect to the grid faster and free indoor space for compute.</a>
+      <p>Vertiv announced on November 12, 2026 the PowerNexus MV UPS, an outdoor‑rated medium‑voltage system that bundles UPS, fault‑ride‑through and AI‑driven power‑smoothing into a single platform. The solution is aimed at AI data centers, promising faster grid connections and freeing indoor floor space for compute hardware. Vertiv also unveiled a dedicated Medium Voltage Laboratory at its Global Large Power R&D and Customer Experience Center in Bologna, Italy, to accelerate next‑generation AI power infrastructure. By addressing the growing power‑density and reliability needs of AI workloads, the product could become a key enabler for larger, more efficient AI clusters.</p>
+      <div class="source">VERTIV</div>
     </div>
     
   </div>
   
   
   
-  <div class="section-title" id="industry_news">AI Industry News <span class="count">5 stories</span></div>
+  <div class="section-title" id="trends">Code Worth Adopting <span class="count">2 stories</span></div>
   <div class="columns-3">
     
     <div class="item">
-      <a href="https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent" target="_blank" rel="noopener noreferrer">Whats new with the Gemini agent</a>
-      <p>Google announced that its Gemini agent is now being rolled out globally for businesses of any size, starting today. The service is optimized for the Gemini 4 Neon model and is directly integrated into Google Workspace, offering specialized coworker agents called "minis" as well as built-in governance controls. The launch expands Gemini’s capabilities beyond consumer use, targeting enterprise workloads such as document drafting, data analysis, and internal support.</p>
-      <div class="source">CLOUD</div>
-    </div>
-    
-    <div class="item">
-      <a href="https://indianexpress.com/section/technology/artificial-intelligence" target="_blank" rel="noopener noreferrer">Artificial Intelligence: Read latest news updates on AI technology</a>
-      <p>Amazon unveiled its new open-weight AI model called Amazon Ergo during the AWS re:Invent 2026 keynote by Peter DeSantis. Ergo is positioned as a business‑focused model with a flexible pricing tier and claims to accelerate adoption of AI across enterprises. The announcement coincided with a broader industry push, highlighted by OpenAI and Anthropic’s plan to transition to post‑quantum cryptography by June 2027, underscoring the rapid pace of AI infrastructure upgrades.</p>
-      <div class="source">INDIANEXPRESS</div>
-    </div>
-    
-    <div class="item">
-      <a href="https://www.brief.news/ai" target="_blank" rel="noopener noreferrer">AI News: The Latest Updates and Advancements in AI from Brief</a>
-      <p>Anthropic’s shares have jumped 52% since its record‑setting $81 billion IPO, lifting the company’s market valuation to roughly $1.7 trillion and earning it a spot among America’s seven largest listed firms. The surge was further amplified by its inclusion in the Nasdaq‑100 effective December 21, driving additional buying pressure. Analysts view the rally as a sign of strong investor confidence in Anthropic’s next‑generation language models.</p>
-      <div class="source">BRIEF</div>
-    </div>
-    
-    <div class="item">
-      <a href="https://www.investors.com/news/technology/ai-stocks-artificial-intelligence-trends-and-news" target="_blank" rel="noopener noreferrer">AI News: Artificial Intelligence Trends And Top AI Stocks To Watch</a>
-      <p>Nvidia filed a delayed Form 10‑Q on Wednesday, a rare late filing that has drawn investor scrutiny amid ongoing market volatility. The filing comes as Broadcom reported strong earnings and Adobe released its quarterly results, prompting a modest rise in Dow Jones and S&P 500 futures. Nvidia’s delay, while not indicating any immediate scandal, highlights the heightened regulatory and reporting pressures on AI‑chip leaders.</p>
-      <div class="source">INVESTORS</div>
-    </div>
-    
-    <div class="item">
-      <a href="https://about.att.com/blogs/2026/physical-ai.html" target="_blank" rel="noopener noreferrer">Why Physical AI Will Be Defined by Operational Readiness</a>
-      <p>AT&T’s latest blog post projects the Physical AI market to exceed $430 billion by 2030, driven by a surge in industrial robot deployments. The International Federation of Robotics reports that over 5 million robots are operational worldwide, with a record 603,000 units installed in 2025 alone. This growth signals that AI is moving from cloud‑based services into tangible, operational settings across manufacturing, logistics, and healthcare.</p>
-      <div class="source">ABOUT</div>
-    </div>
-    
-  </div>
-  
-  
-  
-  <div class="section-title" id="trends">Code Worth Adopting <span class="count">3 stories</span></div>
-  <div class="columns-3">
-    
-    <div class="item">
-      <a href="https://github.com/ninjahawk/livenerf" target="_blank" rel="noopener noreferrer">GitHub - ninjahawk/livenerf: Benchmark for tracking model capability after release. · GitHub</a>
-      <p>The livenerf GitHub repository offers a benchmark suite for monitoring model capability post‑release. It replicates the Opus 5.5 harness but pins the Claude Code CLI to version 2.1.319, while the original stays on 2.1.280, enabling precise version‑level comparisons. Each benchmark row records both CLI version and harness hash, allowing developers to track regressions or improvements across updates. The tool is open‑source and aims to become a standard metric for released AI models.</p>
+      <a href="https://github.com/agent360dev/browser-mcp" target="_blank" rel="noopener noreferrer">GitHub - agent360dev/browser-mcp: The browser tool that can stop ...</a>
+      <p>The "browser-mcp" repository (agent360dev/browser-mcp) provides a lightweight browser tool that can be launched by Claude Code, which automatically spawns an MCP server via stdio. This enables AI coding agents to control a browser session, scrape pages, or perform UI actions without needing a heavyweight Selenium stack. The project is open‑source on GitHub and integrates directly with CopilotAI‑style agents, making it a practical addition for developers building autonomous web‑automation workflows.</p>
       <div class="source">GITHUB</div>
     </div>
     
     <div class="item">
-      <a href="https://thenewstack.io/bash-only-agent-harness" target="_blank" rel="noopener noreferrer">A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half - The New Stack</a>
-      <p>A DeepMind engineer, Schmid, reported that trimming 90% of his AI agent harness reduced inference costs by roughly 50%. By deleting redundant code and simplifying the harness architecture, the agent runs faster while maintaining performance on its coding tasks. The findings were presented in a New Stack article highlighting the growing expense of overly complex agent pipelines. This cost‑saving approach could be adopted by teams building large‑scale coding agents to improve efficiency.</p>
-      <div class="source">THENEWSTACK</div>
+      <a href="https://pypi.org/project/graphifyy/0.9.83" target="_blank" rel="noopener noreferrer">graphifyy 0.9.83 - PyPI</a>
+      <p>graphifyy 0.9.83 is a new PyPI package that lets an AI coding assistant map an entire codebase—including source files, documentation, PDFs, images and videos—into a searchable knowledge graph with a simple "/graphify" command. The latest release (0.9.83) adds support for incremental updates and richer metadata extraction, allowing developers to explore project structure instantly. This tool is positioned as a productivity booster for large codebases, helping teams navigate and reason about their code more effectively.</p>
+      <div class="source">PYPI</div>
+    </div>
+    
+  </div>
+  
+  
+  
+  <div class="section-title" id="productivity">AI Productivity Tips <span class="count">3 stories</span></div>
+  <div class="columns-3">
+    
+    <div class="item">
+      <a href="https://www.instagram.com/reel/Dgu2aB_h-EG" target="_blank" rel="noopener noreferrer">Chrome ನಿಮ್ಮ ಫೋಟೋ ಹಾಕಿ! ಯಾರಿಗೂ ಗೊತ್ತಿಲ್ಲದ ಸೀಕ್ರೆಟ್ ...</a>
+      <p>On November 20, 2026, AI Hack Station posted a short Instagram Reel titled “Chrome ನಿಂಮ್ ಫಟೋ ಹಕಿ!” that walks Kannada‑speaking users through efficient Chrome usage. The video highlights five keyboard shortcuts—such as Ctrl+Shift+T to reopen closed tabs—and demonstrates how to pin frequently visited sites to the bookmarks bar. By localising these productivity tricks, the reel aims to shave minutes off daily browsing tasks for a regional audience.</p>
+      <div class="source">INSTAGRAM</div>
     </div>
     
     <div class="item">
-      <a href="https://www.avinteractive.com/news/products/signageos-launches-mcp-server-covering-50-plus-platforms-09-12-2026" target="_blank" rel="noopener noreferrer">SignageOS launches MCP server covering 50-plus platforms | AV Magazine</a>
-      <p>SignageOS unveiled an MCP (Multi‑Channel Platform) server that operates at the device layer beneath any CMS, enabling AI coding agents like ChatGPT and Claude to manage and build code for over 50 screen platforms. The beta‑stage service lets a single query propagate to every screen in a network, streamlining updates and diagnostics. By abstracting the hardware layer, developers can write one set of instructions that works across heterogeneous signage deployments, potentially reducing integration effort for AI‑driven digital‑signage solutions.</p>
-      <div class="source">AVINTERACTIVE</div>
+      <a href="https://eventslist.co.uk/milton-keynes/events/your-next-employee-isn-t-human-practical-ways-small-businesses-can-use-ai-2026-12-11" target="_blank" rel="noopener noreferrer">Your Next Employee Isn't Human Practical Ways Small Businesses Can Use AI — Windmill Hill Golf Centre | 11 Dec 2026 | EventsList.co.uk</a>
+      <p>The event “Your Next Employee Isn’t Human: Practical Ways Small Businesses Can Use AI” is scheduled for December 11, 2026 at the Windmill Hill Golf Centre. Organisers promise three actionable use‑cases: AI‑powered customer‑support chatbots that can handle up to 80% of routine inquiries, automated copy‑writing tools that generate blog posts in under two minutes, and low‑code analytics dashboards that surface sales trends with a single click. The session targets small‑business owners who need quick, cost‑effective ways to boost productivity without hiring additional staff.</p>
+      <div class="source">EVENTSLIST</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://www.outerbankschamber.com/events/2026/12/11/chamber/hire-your-ai-assistant-hands-on-ai-workshop" target="_blank" rel="noopener noreferrer">Outer Banks Chamber of Commerce - Hands-On AI Workshop, Dec 11</a>
+      <p>Outer Banks Chamber of Commerce is hosting a hands‑on workshop called “Hire Your AI Assistant” on December 11, 2026, offering three interactive hours of training. Participants will learn to onboard a conversational AI assistant, set up email summarisation pipelines, and configure task‑automation flows that reduce manual inbox triage by an estimated 40%. The workshop emphasizes practical onboarding steps so the assistant “actually knows your business,” turning a generic tool into a tailored productivity partner.</p>
+      <div class="source">OUTERBANKSCHAMBER</div>
     </div>
     
   </div>
