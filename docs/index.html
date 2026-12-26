@@ -2,7 +2,7 @@
 <html>
 <head>
 <meta charset="utf-8">
-<title>The AI Herald — December 25, 2026</title>
+<title>The AI Herald — December 26, 2026</title>
 <style>
   :root {
     --ink: #2b1d0e;
@@ -354,7 +354,7 @@
   </script>
 
   <div class="topline">
-    <span>Vol. VI &mdash; No. 25</span>
+    <span>Vol. VI &mdash; No. 26</span>
     <span>An Automated Daily Digest of Artificial Intelligence</span>
   </div>
 
@@ -364,7 +364,7 @@
   </div>
 
   <div class="dateline">
-    <span>December 25, 2026</span>
+    <span>December 26, 2026</span>
     <span>Last Updated: 8:03 AM IST</span>
   </div>
 
@@ -374,14 +374,14 @@
   <div class="frontpage">
     <div class="lead">
       <div class="kicker">Top Story &mdash; AI Agent Skills & Tooling</div>
-      <a class="headline" href="https://www.ox.security/ox-radar/ai-plugin/wshobson-agents" target="_blank" rel="noopener noreferrer">claude-code-workflows Plugin Security Report | OX.Radar</a>
-      <div class="dek">OX.Radar published a security report on the "claude-code-workflows" plugin collection, which bundles plugins, agents, skills, and commands for a range of coding assistants such as Claude Code, OpenAI Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi. The report shows how contributors can author a component once in Markdown using the Claude Code plugin format and then run it across all these tools via a "harness". By centralising the component definition, the ecosystem reduces duplicated effort and surface area for security bugs. The analysis highlights several high‑risk patterns, such as unvalidated command arguments, that could lead to remote code execution if left unchecked.</div>
-      <div class="source">OX</div>
+      <a class="headline" href="https://x.com/buildwithhassan/status/2136486074629161298" target="_blank" rel="noopener noreferrer">Hassan on X: "DeepSeek says everything in its Harness is a plugin, and it took me a while to understand what that …"</a>
+      <div class="dek">Hassan highlighted that DeepSeek’s new "Harness" treats every component—skills, memory modules, and tools—as a plugin, effectively turning the entire agent stack into a modular ecosystem. He explained that a typical coding agent operates in a single feedback loop: it asks the LLM what to do, executes the chosen tool, reads the result, and repeats until the task finishes. This design promises easier swapping of capabilities but also raises questions about consistency across heterogeneous plugins.</div>
+      <div class="source">X</div>
     </div>
     
     <div class="index-rail">
       <h3>Inside Today</h3>
-      <a href="#skills"><span>AI Agent Skills & Tooling</span><span class="n">4</span></a><a href="#prompting"><span>Prompting & Agentic Workflow Techniques</span><span class="n">5</span></a><a href="#startups"><span>AI Startups & Funding</span><span class="n">5</span></a><a href="#model_releases"><span>New Model Releases</span><span class="n">3</span></a><a href="#benchmarks"><span>Benchmarks & Evals</span><span class="n">5</span></a><a href="#industry_news"><span>AI Industry News</span><span class="n">5</span></a><a href="#trends"><span>Code Worth Adopting</span><span class="n">1</span></a>
+      <a href="#skills"><span>AI Agent Skills & Tooling</span><span class="n">4</span></a><a href="#prompting"><span>Prompting & Agentic Workflow Techniques</span><span class="n">5</span></a><a href="#papers"><span>AI/ML Research Papers</span><span class="n">3</span></a><a href="#startups"><span>AI Startups & Funding</span><span class="n">5</span></a><a href="#model_releases"><span>New Model Releases</span><span class="n">1</span></a><a href="#benchmarks"><span>Benchmarks & Evals</span><span class="n">5</span></a><a href="#industry_news"><span>AI Industry News</span><span class="n">4</span></a><a href="#trends"><span>Code Worth Adopting</span><span class="n">4</span></a><a href="#productivity"><span>AI Productivity Tips</span><span class="n">1</span></a>
     </div>
     
   </div>
@@ -393,27 +393,27 @@
   <div class="columns-3">
     
     <div class="item">
-      <a href="https://like-study1.github.io/Oh-My-DSH" target="_blank" rel="noopener noreferrer">Oh-My-DSH · DeepSeek Harness 插件聚合社区</a>
-      <p>The DeepSeek Harness community launched the Oh‑My‑DSH portal, a curated hub for plugins, skills, and design assets that work inside the DeepSeek Harness sidebar. Popular entries include the "ZSeven‑W/dsh‑game‑studio" plugin with 1,301 stars and the "op7418/dsh‑guizang‑design" collection with 1,298 stars, both offering one‑click publishing to GitHub Pages or Cloudflare. The platform lets users describe a simple game in a sentence, swap in AI‑generated art, and deploy it instantly, showcasing how plug‑and‑play tooling can accelerate creative workflows. The site also aggregates AI‑art, PPT, and content‑generation skills into a single, searchable interface.</p>
-      <div class="source">LIKE-STUDY1</div>
+      <a href="https://arxiv.org/html/2612.41397" target="_blank" rel="noopener noreferrer">Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses</a>
+      <p>Researchers released the arXiv paper "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses" (arXiv:2612.41397) which uncovers security risks when third‑party plugins from different carriers (skills, memory, MCP tools) are combined. The study demonstrates that the DeepSeek harness can be tricked into executing malicious tool chains, suggesting that existing defenses that protect a single carrier are insufficient. The authors propose a cross‑carrier verification layer to mitigate these composition attacks.</p>
+      <div class="source">ARXIV</div>
     </div>
     
     <div class="item">
-      <a href="https://github.com/hashgraph-online/hol-guard" target="_blank" rel="noopener noreferrer">GitHub - hashgraph-online/hol-guard: Open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime. · GitHub</a>
-      <p>GitHub’s hol‑guard project introduces an open‑source antivirus and firewall designed specifically for AI agents, targeting risky tools, secret leakage, prompt injection, and malicious packages at runtime. It defines detection surfaces for several ecosystems: Codex plugins via ".codex‑plugin/plugin.json", Claude Code via ".claude‑plugin/plugin.json", and DeepSeek Harness through "package.json" with a "dsh.bundle" declaration or a "dsh.bundle.mode" set to "patch". By intercepting these manifests, hol‑guard can block unsafe MCP servers, plugins, and skills before they execute. The repository currently ships with rule sets covering over 150 known malicious signatures.</p>
+      <a href="https://github.com/agent-sh" target="_blank" rel="noopener noreferrer">agent-sh · GitHub</a>
+      <p>The open‑source "agent-sh" project on GitHub introduced a plugin marketplace and workflow runtime for coding agents, currently listing 11 plugins, 5 agents, and 14 skills that work across Claude Code, Codex, OpenCode, Cursor, and Kiro. The platform allows developers to register new plugins via a simple manifest and orchestrate multi‑step tasks through a unified runtime. Its modular architecture aims to accelerate the creation of custom AI‑driven development assistants.</p>
       <div class="source">GITHUB</div>
     </div>
     
     <div class="item">
-      <a href="https://mit-cdfg.github.io/Survey-AI-for-3D-modeling-Robotics" target="_blank" rel="noopener noreferrer">On the Opportunities and Risks of Frontier Models for 3D Modeling, Computational Design and Robotics | MIT CSAIL</a>
-      <p>MIT CSAIL released a survey on frontier models for 3D modeling, computational design, and robotics that dedicates a whole section (Section 3.1) to the "agentic tool layer" and its harnesses. Table 1 enumerates representative examples of tool interfaces, including the newly announced HYPER3D Agentic Mode, which exposes a standard API for models to invoke external design tools. The authors argue that such harnesses enable models to run offline scripts, query tool servers, and integrate feedback loops, dramatically expanding the practical utility of large models in engineering domains. The paper also flags open security and reliability challenges that arise when agents continuously invoke external services.</p>
-      <div class="source">MIT-CDFG</div>
+      <a href="https://agent-skills.cc" target="_blank" rel="noopener noreferrer">Curated Skills Marketplace | 1,000+ Claude Code Skills | Agent Skills</a>
+      <p>The curated Agent Skills marketplace (agent-skills.cc) launched with over 1,000 publicly available Claude Code skills, covering tasks from git operations to code explanation. Each skill is packaged with a SKILL.md descriptor, making it instantly discoverable and loadable by Claude Code agents. The site positions itself as a one‑stop hub for developers seeking ready‑made agent extensions, reducing the time to integrate new capabilities.</p>
+      <div class="source">AGENT-SKILLS</div>
     </div>
     
     <div class="item">
-      <a href="https://github.com/imsai-sh/awesome-deepseek-harness-plugins/blob/main/README.md" target="_blank" rel="noopener noreferrer">awesome-deepseek-harness-plugins/README.md at main · imsai-sh/awesome-deepseek-harness-plugins · GitHub</a>
-      <p>The "awesome‑deepseek‑harness‑plugins" GitHub repository compiles a community‑maintained list of plugins, skills, and command bundles for the DeepSeek Harness platform. The README categorises entries by function—coding assistants, AI‑art generators, and workflow automations—and links to each project's repository, version tag, and star count. As of the latest commit, the list includes over 70 plugins, with the most starred ones reaching upwards of 1.3k stars, indicating strong developer adoption. This curated index aims to lower the barrier for developers to discover and reuse proven tooling across AI agent projects.</p>
-      <div class="source">GITHUB</div>
+      <a href="https://fezeymedia.com/claude-skills" target="_blank" rel="noopener noreferrer">Trending Claude Skills on GitHub (Updated Twice Daily) | Fezey Media</a>
+      <p>Fezey Media’s "Trending Claude Skills" page aggregates the most popular Claude skill repositories and updates the list twice daily. It explains that a Claude skill is a folder containing a SKILL.md file plus optional scripts, allowing the model to load and execute the skill on demand. By providing real‑time popularity metrics, the service helps users identify high‑impact tools for their Claude agents.</p>
+      <div class="source">FEZEYMEDIA</div>
     </div>
     
   </div>
@@ -424,35 +424,62 @@
   <div class="columns-3">
     
     <div class="item">
-      <a href="https://arxiv.org/html/2612.38147v1" target="_blank" rel="noopener noreferrer">SysConAgent: An LLM-based Agentic Approach for Automated System Level Concurrency Bug Reproduction</a>
-      <p>The SysConAgent paper introduces a three‑phase, LLM‑driven workflow for automatically reproducing system‑level concurrency bugs. Each phase uses specialized sub‑agents that invoke the LLM with task‑specific prompts, and the process is outlined in Algorithm 1. The analysis phase (lines 1‑3) extracts bug context, followed by a generation phase and an execution phase that validates reproduced bugs. This research showcases how agentic pipelines can tackle complex software debugging tasks.</p>
-      <div class="source">ARXIV</div>
+      <a href="https://github.com/FlorianBruniaux/claude-code-ultimate-guide?ref=devaisemanal.com" target="_blank" rel="noopener noreferrer">GitHub - FlorianBruniaux/claude-code-ultimate-guide at devaisemanal.com · GitHub</a>
+      <p>The GitHub repository "claude-code-ultimate-guide" compiles a structured reference for building Claude‑based AI agents. It breaks down the workflow into sections such as "Agent Harness Engineering," "Loop & Graph Engineering," and "AI Design Patterns," giving developers a step‑by‑step map from understanding Claude internals to securing sandboxed deployments. By laying out concrete modules for each stage, the guide aims to streamline the creation of production‑ready, agentic applications.</p>
+      <div class="source">GITHUB</div>
     </div>
     
     <div class="item">
-      <a href="https://www.facebook.com/100083241103501/posts/swipe-to-see-the-latest-claude-code-workflow-shared-by-its-creator-boris-cherny/1179111588206867" target="_blank" rel="noopener noreferrer">Boris Cherny's 2027 Claude Code workflow for automation and coding</a>
-      <p>Boris Cherny unveiled a new Claude Code automation workflow on Facebook, detailing the specific tools and techniques he uses to streamline coding and deployment. The post highlights integrations with Claude’s native APIs, custom scripts, and CI/CD pipelines, illustrating how developers can orchestrate end‑to‑end automation without manual intervention. By publishing the exact steps, Cherny provides a concrete template for practitioners looking to adopt Claude‑based agentic workflows.</p>
-      <div class="source">FACEBOOK</div>
-    </div>
-    
-    <div class="item">
-      <a href="https://www.linkedin.com/top-content/project-management/adaptive-project-management-techniques/adapting-plans-in-ai-assisted-projects" target="_blank" rel="noopener noreferrer">Adapting Plans in AI-Assisted Projects - LinkedIn</a>
-      <p>LinkedIn’s article on "Adapting Plans in AI‑Assisted Projects" lists eight core agentic AI workflow patterns that builders should master, starting with the "Single‑Shot" pattern – one prompt, one response. The piece breaks down each pattern with brief use‑case examples, aiming to help teams choose the right prompting strategy for different project stages. Highlighting these patterns gives practitioners a quick reference for structuring prompt‑driven pipelines.</p>
+      <a href="https://www.linkedin.com/pulse/stack-loop-harness-factory-akshay-dixit-yq6oc" target="_blank" rel="noopener noreferrer">The stack: loop, harness, factory - LinkedIn</a>
+      <p>Akshay Dixit's LinkedIn post introduces "The stack: loop, harness, factory," a three‑layer model for agentic systems. The "loop" is defined as the smallest unit of work—gathering context, acting, checking the result, and repeating—while the "harness" orchestrates multiple loops and the "factory" handles agent instantiation. This taxonomy provides a concise vocabulary for engineering scalable, reusable AI agents.</p>
       <div class="source">LINKEDIN</div>
     </div>
     
     <div class="item">
-      <a href="https://intellipaat.com/agentic-ai-course" target="_blank" rel="noopener noreferrer">Agentic AI Course - Agentic Systems & Design - IITM Pravartak</a>
-      <p>Intellipaat’s new Agentic AI Course announces hands‑on projects where students build citation‑enabled RAG agents and stateful multi‑agent workflows using LangGraph. Learners will create a "Multi‑Agent Research & Decision System" that coordinates specialized agents for data retrieval, analysis, validation, and reporting. The curriculum emphasizes practical prompt engineering and tool integration, equipping participants to design production‑ready agentic pipelines.</p>
-      <div class="source">INTELLIPAAT</div>
+      <a href="https://arxiv.org/html/2612.40937v1" target="_blank" rel="noopener noreferrer">Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design</a>
+      <p>The arXiv paper "Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design" proposes a new agentic framework that combines GraphRAG with interactive chat to support aircraft design. Version 1 (v1) outlines how the system adaptively plans tasks and updates its internal graph based on evolving design requirements, moving beyond static pipelines. The approach showcases how domain‑specific agentic workflows can integrate retrieval‑augmented generation for complex engineering problems.</p>
+      <div class="source">ARXIV</div>
     </div>
     
     <div class="item">
-      <a href="https://www.infoq.com/articles/architecture-trends-2026" target="_blank" rel="noopener noreferrer">InfoQ Software Architecture and Design Trends Report - 2026 - InfoQ</a>
-      <p>InfoQ’s 2026 Architecture Trends Report identifies "Harness Engineering" as an emerging discipline born from RAG and context‑engineering practices required for sophisticated agentic AI systems. The report describes how harnesses act as foundational layers that aggregate and manage agentic traffic, enabling more complex use cases. This trend signals a shift toward dedicated infrastructure for scaling agentic workflows across enterprises.</p>
-      <div class="source">INFOQ</div>
+      <a href="https://medium.com/generative-ai-101/6-backend-engineering-patterns-every-ai-agent-needs-e607582f1043" target="_blank" rel="noopener noreferrer">6 Backend Engineering Patterns Every AI Agent Needs - Medium</a>
+      <p>A Medium article titled "6 Backend Engineering Patterns Every AI Agent Needs" enumerates common pitfalls such as infinite loops, duplicate emails, and malformed JSON responses, and offers patterns to mitigate them. The piece highlights patterns like idempotent actions, timeout guards, and structured output validation, presenting concrete examples of how agents can fail without proper backend safeguards. These patterns are positioned as essential building blocks for robust, production‑grade AI agents.</p>
+      <div class="source">MEDIUM</div>
     </div>
     
+    <div class="item">
+      <a href="https://aiskill.market/blog/session-memory-vs-long-term-memory" target="_blank" rel="noopener noreferrer">Session Memory vs Long-Term Memory: Picking the Right Layer - AI Skill Market Blog | AI Skill Market</a>
+      <p>The AI Skill Market blog "Session Memory vs Long‑Term Memory: Picking the Right Layer" examines when to incorporate persistent memory into AI agents. It warns that many products add a permanent memory layer unnecessarily, increasing storage costs and privacy exposure, and suggests first asking "do we need one at all?" before selecting a framework. The article urges teams to evaluate the trade‑offs between short‑term session memory and longer‑term storage for each use case.</p>
+      <div class="source">AISKILL</div>
+    </div>
+    
+  </div>
+  
+  
+  
+  <div class="side-box" id="papers">
+    <h3>AI/ML Research Papers <span class="count">3 stories</span></h3>
+    <div class="columns-3">
+      
+      <div class="side-item">
+        <a href="https://arxiv.org/html/2612.40460v1" target="_blank" rel="noopener noreferrer">Efficient Randomized Sampling for Linear Banditswith Optimal Minimax Regret</a>
+        <p>The paper introduces a new randomized sampling algorithm for linear bandits that attains optimal minimax regret, improving over prior methods that relied on deterministic or simpler stochastic approaches. By carefully balancing exploration and exploitation, the authors prove a regret bound that matches the known lower bound for the linear bandit setting. This contribution tightens theoretical guarantees and could enable more efficient decision‑making in high‑dimensional online learning tasks.</p>
+        <div class="source">ARXIV</div>
+      </div>
+      
+      <div class="side-item">
+        <a href="https://arxiv.org/html/2612.40532v1" target="_blank" rel="noopener noreferrer">WEDex: Can Frontier Models ControlTwo Dexterous Hands in the Real World?</a>
+        <p>WEDex investigates whether frontier foundation models can directly control two real‑world dexterous robot hands, each with five fingers, without extensive task‑specific engineering. Building on Anthropic’s findings that the abstraction level of the model‑to‑robot interface is critical, the study removes many harnessed capabilities and evaluates vision‑language‑action policies on a dual‑hand manipulation benchmark. The results show that large‑scale models can coordinate complex bimanual actions, highlighting a path toward more generalizable robot control.</p>
+        <div class="source">ARXIV</div>
+      </div>
+      
+      <div class="side-item">
+        <a href="https://arxiv.org/html/2612.26961v2" target="_blank" rel="noopener noreferrer">Agent-Driven Optimization for Semantic Query Plans</a>
+        <p>Agent‑Driven Optimization for Semantic Query Plans presents RAPTOR, an agent‑driven framework that leverages frontier large language models to generate multiple high‑potential query rewrites in parallel, rather than applying a single rule at a time. By reasoning over both operator‑level and plan‑level transformations, RAPTOR accelerates the search for optimal execution plans in database systems. The approach demonstrates that LLMs can meaningfully contribute to database optimizer design, opening new avenues for AI‑enhanced data processing.</p>
+        <div class="source">ARXIV</div>
+      </div>
+      
+    </div>
   </div>
   
   
@@ -461,58 +488,46 @@
   <div class="columns-3">
     
     <div class="item">
-      <a href="https://forgeglobal.com/insights/startup-trends-10-private-companies-behind-2026-largest-funding-rounds" target="_blank" rel="noopener noreferrer">Insights: 10 Private Companies Behind 2026's Largest Funding Rounds - Forge</a>
-      <p>Thinking Machines Lab, founded in 2024 by former OpenAI executive Mira Murati, announced a massive $6.59 billion Series A funding round in November 2026. The round was backed by investors including Accel and Nvidia and values the San Francisco‑based AI research lab at roughly $40 billion post‑money. The capital will be used to develop customizable AI models and tools for researchers, positioning the startup as one of the biggest AI R&D financings of the year.</p>
-      <div class="source">FORGEGLOBAL</div>
+      <a href="https://techfundingnews.com/which-us-ai-companies-raised-the-most-in-2026-openai-anthropic-spacexai-and-waymo-lead" target="_blank" rel="noopener noreferrer">Which US AI companies raised the most in 2026? OpenAI, Anthropic, SpaceXAI and Waymo lead — TFN</a>
+      <p>On January 6, 2026, xAI (formerly SpaceXAI) announced a $20 billion Series E funding round, surpassing its original $15 billion target. The round was led by a consortium that included Nvidia, Cisco Investments, Valor Equity Partners, StepStone Group, Fidelity, Qatar Investment Authority, MGX and Baron Capital Group. The massive capital infusion is earmarked for expanding computing infrastructure, accelerating model development, and scaling the company’s global operations.</p>
+      <div class="source">TECHFUNDINGNEWS</div>
     </div>
     
     <div class="item">
-      <a href="https://parsers.substack.com/p/weekly-top-startup-vc-news-of-december-0f6" target="_blank" rel="noopener noreferrer">Weekly TOP Startup / VC news of December 24, 2026</a>
-      <p>Ellipsis Health closed a $70 million Series B round to scale its artificial‑intelligence platform across the healthcare sector. The round was co‑led by CVS Health Ventures and Salesforce, with participation from Khosla Ventures and other investors. The funding will accelerate the company's clinical AI tools for patient monitoring and expand its presence beyond its San Francisco headquarters.</p>
-      <div class="source">PARSERS</div>
+      <a href="https://www.facebook.com/Techmeme/posts/ai-recording-device-maker-plaud-raised-a-73m-series-a-from-investors-including-v/1636341545194820" target="_blank" rel="noopener noreferrer">Techmeme on Facebook: "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide a…"</a>
+      <p>AI‑powered note‑taking startup Plaud closed a $73 million Series A round, achieving a $1 billion post‑money valuation. Investors such as Vertex and Carbide participated, and the company now reports 3 million users and 8 000 business customers. The funding will be used to broaden its AI recording‑device platform and accelerate product roll‑outs across enterprise markets.</p>
+      <div class="source">FACEBOOK</div>
     </div>
     
     <div class="item">
-      <a href="https://dealroom.co/news/184863-apparel-inventory-ai-startup-haikuri-raises-309-000-for-revenue-based-fi" target="_blank" rel="noopener noreferrer">Apparel inventory-AI startup haikuri raises $309,000 for revenue-based financing | Dealroom News</a>
-      <p>Tokyo‑based AI startup haikuri raised about ¥50 million (approximately $309,000) in a seed round to launch Vestory Capital, a revenue‑based financing service for apparel brands. The financing came from a third‑party allocation to a fund run by Inclusion Japan and was completed in November 2026. Haikuri aims to use its inventory‑management AI to assess brand cash flow and offer flexible capital to fashion retailers.</p>
+      <a href="https://www.aol.com/articles/japan-backs-sakana-ai-22-073426000.html" target="_blank" rel="noopener noreferrer">Japan backs Sakana AI with ¥22 billion to build self-improving AI agents - AOL</a>
+      <p>The Japanese government has pledged ¥22 billion (about $260 million) to Sakana AI K.K., an AI‑development startup focused on self‑improving generative agents. The funding aims to bolster domestically produced AI models and reduce reliance on foreign providers. Sakana AI plans to use the capital to build large‑scale training clusters and launch a suite of AI agents for industry applications.</p>
+      <div class="source">AOL</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://dealroom.co/news/184957-ai-video-startup-lumina-to-go-public-in-500m-spac-merger" target="_blank" rel="noopener noreferrer">AI video startup Lumina to go public in $500M SPAC merger</a>
+      <p>Lumina AI Group, a generative‑AI platform for video and image creation, agreed to merge with Future Money Acquisition Corporation in a SPAC deal valued at roughly $500 million. The transaction will take Lumina public on the Nasdaq under the ticker "LUMN" and provide the startup with capital to scale its cloud‑based creative suite. The move follows a surge in demand for AI‑generated media tools across advertising and entertainment.</p>
       <div class="source">DEALROOM</div>
     </div>
     
     <div class="item">
-      <a href="https://newmarketpitch.com/blogs/news/legal-ai-top-startups-fundraising" target="_blank" rel="noopener noreferrer">Top legal AI startups by total funding raised – New Market Pitch</a>
-      <p>A New Market Pitch analysis highlighted the top legal AI startups by total funding, noting that Clio secured a $900 million financing round in July 2024, part of which comprised secondary share sales. The report ranks other legal‑tech firms based on cumulative capital raised, underscoring the rapid inflow of investment into AI‑driven legal solutions. The article provides a benchmark for the sector’s growth and investor appetite.</p>
-      <div class="source">NEWMARKETPITCH</div>
-    </div>
-    
-    <div class="item">
-      <a href="https://www.facebook.com/LondonReal/posts/70-million-in-revenue-in-2024-280-million-in-2025-thats-plaud-a-san-francisco-ai/1749839719830970" target="_blank" rel="noopener noreferrer">Plaud ai revenue growth 2024 to 2026 - Facebook</a>
-      <p>Plaud AI announced it has raised $73 million, bringing its post‑money valuation above $1 billion according to the CEO. The company projects revenue of $560 million by 2026, up from $280 million in 2025, reflecting strong market traction for its generative‑AI products. The new capital will fund product expansion and scaling of its AI platform across enterprise customers.</p>
-      <div class="source">FACEBOOK</div>
+      <a href="https://www.aiposthub.com/en/spacex-acquires-ai-coding-powerhouse-cursor-for-60-billion-a-full-analysis-of-the-largest-ai-startup-acquisition-in-history-en-0c8942" target="_blank" rel="noopener noreferrer">SpaceX Acquires AI Coding Powerhouse Cursor for $60 Billion: A Full Analysis of the Largest AI Startup Acquisition in History</a>
+      <p>SpaceX announced the acquisition of Anysphere, the developer of the AI code editor Cursor, in an all‑stock transaction worth $60 billion—the largest ever for an AI startup. The deal, disclosed on June 16, 2026, reflects SpaceX’s strategy to integrate advanced coding assistance into its engineering workflow. The acquisition also positions SpaceX as a major player in the AI tooling market, dwarfing previous AI‑focused deals.</p>
+      <div class="source">AIPOSTHUB</div>
     </div>
     
   </div>
   
   
   
-  <div class="section-title" id="model_releases">New Model Releases <span class="count">3 stories</span></div>
+  <div class="section-title" id="model_releases">New Model Releases <span class="count">1 stories</span></div>
   <div class="columns-3">
     
     <div class="item">
-      <a href="https://emergent.sh/news/fermion-research-releases-neutrino-2-26b-model" target="_blank" rel="noopener noreferrer">Fermion Research Releases Neutrino-2, a 26B Model in 4.8GB</a>
-      <p>Fermion Research announced the release of Neutrino-2, a 26‑billion‑parameter language model compressed to just 4.8 GB. The company says the model retains 98.8% of the average performance of the original reference model across nine benchmark suites, matching the official model on the MATH‑500 test and surpassing it on HumanEval+, BFCL function‑calling, and the 11‑language MGSM benchmark. By offering near‑full capability in a tiny footprint, Neutrino-2 aims to make high‑end LLMs more accessible for edge deployments and research labs with limited storage.</p>
-      <div class="source">EMERGENT</div>
-    </div>
-    
-    <div class="item">
-      <a href="https://mlq.ai/news/loyal-ais-ternary-27b-model-fits-in-616-gb-and-tops-386000-downloads" target="_blank" rel="noopener noreferrer">Loyal AI's ternary 27B model fits in 6.16 GB and tops 386,000 downloads | MLQ.ai</a>
-      <p>Loyal AI unveiled a ternary‑quantized 27‑billion‑parameter model that fits into a 6.16 GB file and has already attracted over 386,000 downloads. The model is derived from Alibaba's Qwen 3.8 27B and is benchmarked against both the full‑precision Qwen baseline and PrismML's Bonsai 2.5 27B ternary model, showing competitive accuracy while using only ternary weights. This release demonstrates the growing viability of extreme quantization for large models, enabling faster inference on consumer‑grade hardware.</p>
-      <div class="source">MLQ</div>
-    </div>
-    
-    <div class="item">
-      <a href="https://af.net/realtime/z-ai-releases-open-weights-for-flagship-glm-5-4-built-on-loop-transformer-architecture" target="_blank" rel="noopener noreferrer">Z.ai Releases Open Weights for Flagship GLM-5.4 Built on Loop…</a>
-      <p>Z.ai released the open‑weight checkpoint for its flagship GLM‑5.4 model on December 23, 2026, publishing it to Hugging Face for public use. GLM‑5.4 is the first Z.ai flagship built on the Loop Transformer architecture, which reuses shared processing layers to boost computational efficiency. Making the weights openly available is intended to foster community‑driven research and accelerate adoption of the novel Loop design across the LLM ecosystem.</p>
-      <div class="source">AF</div>
+      <a href="https://felloai.com/best-open-source-ai-models" target="_blank" rel="noopener noreferrer">Best Open Source AI Models in 2026 (Ranked)</a>
+      <p>Moonshot AI unveiled its Kimi K3.1 Pro on November 2, 2026, expanding the Kimi line just ten days after the original Kimi K3 launch. The model retains the 2.78 trillion parameters of its predecessor but uses a Mixture‑of‑Experts architecture that activates 104 billion parameters per token, enabling a 1‑million‑token context window. By tying the original Kimi K3 as the largest publicly available model, Kimi K3.1 Pro underscores the rapid scaling of open‑source LLMs and intensifies competition with closed‑source offerings. Its release was highlighted in a ranking of the best open‑source AI models for 2026, confirming its immediate impact on the ecosystem.</p>
+      <div class="source">FELLOAI</div>
     </div>
     
   </div>
@@ -523,83 +538,108 @@
   <div class="columns-3">
     
     <div class="item">
-      <a href="https://benchlm.ai/benchmarks/brevity-bench" target="_blank" rel="noopener noreferrer">Brevity Benchmark Leaderboard & Scores — December 2026</a>
-      <p>The Brevity Benchmark leaderboard released its December 2026 update, showing only two models evaluated. Nemotron 3.5 Bolt E4B achieved the highest published score at 82.84%, though the report notes this does not establish a clear market leader. The benchmark distinguishes lab‑reported, benchmark‑run, and independent scores, highlighting the need for more diverse evaluations.</p>
+      <a href="https://iternal.ai/llm-benchmark-repository" target="_blank" rel="noopener noreferrer">LLM Leaderboard (September 2026): Raw Benchmark Scores</a>
+      <p>The LLM Leaderboard for September 2026 now publishes raw benchmark results for a wide range of tests, including MMLU‑Pro, GPQA Diamond, SWE‑bench Verified, LiveCodeBench, Aider Polyglot, BFCL, and the Chatbot Arena ELO rating. Each model row also shows token‑pricing information, source attribution for every score, and the data are refreshed daily. The repository aims to give researchers transparent, comparable performance numbers across both frontier and open‑weight models.</p>
+      <div class="source">ITERNAL</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://www.youtube.com/watch?v=0cQqkusGgsk" target="_blank" rel="noopener noreferrer">PEEREVAL: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review 2026-12-25</a>
+      <p>PEEREVAL, an open‑source toolkit and leaderboard released on 25 December 2026, lets experts rank LLMs through pairwise peer‑review. In its first evaluation the peer panel achieved 76 % accuracy, markedly higher than individual models such as GPT‑6 Astra, which showed a negative correlation with human judgments when evaluated alone. The platform highlights the scalability challenges of pairwise evaluation but promises a more human‑aligned ranking method.</p>
+      <div class="source">YOUTUBE</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://www.instagram.com/reel/DhW8I8ahJDb" target="_blank" rel="noopener noreferrer">Go Green Ai on Instagram: "29 AI models. 8 AI labs. One unusual biomechanics challenge. 🧠 Researcher Ricardo Pinho built COITAL…"</a>
+      <p>Researcher Ricardo Pinho introduced COITAL‑BENCH, a new computational benchmark that tests how frontier AI models reason about human biomechanics. The study evaluated 29 models from eight labs—including OpenAI, Anthropic, Google, and Meta—on a set of biomechanics challenges, revealing large performance gaps between providers. COITAL‑BENCH is positioned as a first step toward systematic assessment of AI's understanding of complex physical systems.</p>
+      <div class="source">INSTAGRAM</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://mlq.ai/news/epoch-ai-refuses-to-verify-artificial-analysiss-gdpval-aa-v21-benchmark-after-creator-declines-audit-data" target="_blank" rel="noopener noreferrer">Epoch AI declines to verify GDPval-AA v2.1 without the creator's audit data | MLQ.ai</a>
+      <p>Epoch AI announced it will not verify the GDPval‑AA v2.1 benchmark after its creator refused to share audit data, raising concerns about the benchmark’s credibility. The evaluation involves three LLM judges—GPT‑5.6 Sol, Gemini 3.8 Flash, and Claude Opus 5—and includes 40 modified OpenAI task files whose adoption remains unclear. Without independent verification, the benchmark’s reported scores cannot be trusted for rigorous model comparison.</p>
+      <div class="source">MLQ</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://benchlm.ai/benchmarks/deck-bench" target="_blank" rel="noopener noreferrer">DECK-Bench Leaderboard & Scores — December 2026 | BenchLM.ai</a>
+      <p>DECK‑Bench, an internal benchmark from Moonshot AI that measures presentation and deck‑production capabilities, posted its December 2026 scores with Kimi K3 leading at 73.5 %. While the leaderboard is not used for overall model ranking, the results provide insight into specialized workflow performance across several LLMs. The release underscores growing interest in domain‑specific evaluation beyond generic language tasks.</p>
       <div class="source">BENCHLM</div>
     </div>
     
-    <div class="item">
-      <a href="https://www.benchleader.com/benchmarks/aa_cyber_index" target="_blank" rel="noopener noreferrer">AA Cyber Index leaderboard (Nov 2026) | BenchLeader</a>
-      <p>The AA Cyber Index leaderboard (Nov 2026) ranks AI models on a cyber‑security suite, with DeepSeek V4.1 Flash 1017 leading at a score of 56.8. The list also features Kimi K3.1 Pro at 64.1 and GPT‑6 Luna at 52.7, showing a spread of capabilities across vendors. The index aims to provide a standardized comparison for security‑focused AI performance.</p>
-      <div class="source">BENCHLEADER</div>
-    </div>
+  </div>
+  
+  
+  
+  <div class="section-title" id="industry_news">AI Industry News <span class="count">4 stories</span></div>
+  <div class="columns-3">
     
     <div class="item">
-      <a href="https://healthcarediscovery.ai/benchmarks" target="_blank" rel="noopener noreferrer">Healthcare AI Benchmark Registry: 63 Medical AI Benchmarks Compared</a>
-      <p>The Healthcare AI Benchmark Registry published a comparative table of 63 medical AI benchmarks, aggregating scores from domains such as diagnosis, imaging, and triage. It includes the Awesome Agents Medical LLM Leaderboard and BetterBench audit framework, offering a single reference point for clinicians and researchers. The registry is intended to improve transparency and reproducibility in medical AI evaluation.</p>
-      <div class="source">HEALTHCAREDISCOVERY</div>
-    </div>
-    
-    <div class="item">
-      <a href="https://artificialanalysis.ai/evaluations/deeprsi" target="_blank" rel="noopener noreferrer">DeepRSI v1.1: Agentic Machine Learning Research Benchmark | Artificial Analysis</a>
-      <p>DeepRSI v1.1 was introduced as a new Agentic Machine Learning Research Benchmark, expanding testing to 30 academic disciplines via the MMMU‑Pro benchmark and adding 58 out‑of‑domain instruction‑following tasks in the IFBench suite. The goal is to eliminate shortcut solutions and enforce rigorous multimodal evaluation. Early results suggest the benchmark can differentiate models that previously appeared similar on standard tests.</p>
-      <div class="source">ARTIFICIALANALYSIS</div>
+      <a href="https://techfundingnews.com/which-us-ai-companies-raised-the-most-in-2026-openai-anthropic-spacexai-and-waymo-lead" target="_blank" rel="noopener noreferrer">Which US AI companies raised the most in 2026? OpenAI, Anthropic, SpaceXAI and Waymo lead — TFN</a>
+      <p>In February 2026 OpenAI announced a $110 billion investment commitment at a $730 billion pre‑money valuation, and the round closed on March 31 with $122 billion in committed capital, pushing the post‑money valuation to $852 billion. The massive funding underscores the escalating capital requirements for frontier AI development and positions OpenAI ahead of most rivals. Major backers include Amazon, Nvidia and SoftBank, highlighting the strategic importance of AI across tech ecosystems.</p>
+      <div class="source">TECHFUNDINGNEWS</div>
     </div>
     
     <div class="item">
       <a href="https://parallel.ai" target="_blank" rel="noopener noreferrer">Parallel | Web Search and Research APIs for AI Agents</a>
-      <p>Parallel.ai published a benchmark comparison that measures both cost per mille (CPM) and accuracy for AI agents across tiers, noting that the Frontier tier uses a GPT‑5 class model. Evals run on September 9, 2026 show cost‑accuracy trade‑offs, with the SimpleQA Verified test providing a log‑scaled view of USD per 1,000 requests versus percent accuracy. The data aims to help developers choose the most efficient model for their budget.</p>
+      <p>Parallel AI, a startup focused on web‑search infrastructure for AI agents, closed a $40 million Series B round last week and has accelerated hiring in enterprise sales. The funding will expand its "Parallel retrieval" platform, which aims to improve answer quality for large language models by providing scalable, up‑to‑date web data. This move reflects growing investor confidence in specialized AI‑centric retrieval services as core components of next‑generation AI applications.</p>
       <div class="source">PARALLEL</div>
     </div>
     
-  </div>
-  
-  
-  
-  <div class="section-title" id="industry_news">AI Industry News <span class="count">5 stories</span></div>
-  <div class="columns-3">
-    
     <div class="item">
-      <a href="https://www.marketbeat.com/stocks/NYSE/AI/news" target="_blank" rel="noopener noreferrer">AI News Today | Why did C3.ai stock go down today?</a>
-      <p>C3.ai (NYSE:AI) saw its share price tumble to a new 52‑week low after a significant insider sale. CEO Mark Templeton sold 17,150 shares, prompting investors to question confidence in the company’s upcoming Q2 2027 earnings. The drop highlights broader market pressure on AI‑focused firms as they grapple with valuation volatility.</p>
-      <div class="source">MARKETBEAT</div>
+      <a href="https://insight.tmcnet.com/insight/us-employers-cite-ai-in-142393-planned-job-cuts-up-160-c3d7da" target="_blank" rel="noopener noreferrer">US Employers Cite AI in 142,393 Planned Job Cuts, Up 160% | TMC Insight</a>
+      <p>According to TMC Insight, U.S. employers cited AI as a factor in 142,393 planned job cuts, a 160 % increase over the previous period, indicating AI’s accelerating impact on workforce reductions. The report also notes Allstate’s launch of the Allstate Large Language Intelligent Ecosystem (ALLIE), an internal LLM suite that will reshape business processes and create new AI‑enabled roles. The data highlights both the disruptive potential of AI on employment and the parallel push by firms to embed AI internally.</p>
+      <div class="source">INSIGHT</div>
     </div>
     
     <div class="item">
-      <a href="https://www.forrester.com/ai" target="_blank" rel="noopener noreferrer">AI Into Action: Stop Experimenting. Start Accelerating.</a>
-      <p>At UiPath’s FUSION 2026 conference, the automation leader announced a shift toward "Enterprise AI" with new Adaptive Process Orchestration and Autonomous Testing capabilities. The company emphasized trust and governance over a pure AI‑first narrative, positioning itself to help large organizations manage AI risk. This strategy signals UiPath’s intent to capture more of the $200 billion enterprise automation market.</p>
-      <div class="source">FORRESTER</div>
-    </div>
-    
-    <div class="item">
-      <a href="https://www.facebook.com/jbpritzker/posts/big-tech-doesnt-get-a-free-pass-starting-jan-1-the-biggest-ai-companies-have-to/1744721080353888" target="_blank" rel="noopener noreferrer">JB Pritzker on Facebook: "Big Tech doesn't get a free pass. Starting Jan. 1, the biggest AI companies have to disclose the ris…"</a>
-      <p>Illinois Governor J.B. Pritzker announced that, starting Jan. 1, the state will require the nation’s biggest AI companies to disclose the risks of their systems and file incident reports within 72 hours of a failure. The rule aims to plug a perceived federal enforcement gap and force firms like OpenAI and Anthropic to be more transparent. It marks one of the first state‑level mandates targeting AI risk disclosure.</p>
-      <div class="source">FACEBOOK</div>
-    </div>
-    
-    <div class="item">
-      <a href="https://superpowerdaily.com/research/policy-implementation/versions/v111" target="_blank" rel="noopener noreferrer">AI Policy Implementation Clock | Archive v111 | Superpower Daily</a>
-      <p>The Australian government unveiled a new AI safety regulator tasked with enforcing penalties on frontier AI developers. The proposal outlines six mandatory obligations for AI firms, ranging from risk assessments to transparency reporting. If enacted, the regulator would become the first dedicated national body focused on AI safety enforcement.</p>
-      <div class="source">SUPERPOWERDAILY</div>
-    </div>
-    
-    <div class="item">
-      <a href="https://www.facebook.com/CGTNGlobalBusiness/videos/china-is-making-it-easier-for-ai-entrepreneurs-to-get-started-zhejiangs-huanglon/2181493089140064" target="_blank" rel="noopener noreferrer">CGTN Global Business on Facebook: "China is making it easier for AI entrepreneurs to get started. Zhejiang's Huanglong Island is offeri…"</a>
-      <p>China’s Zhejiang province is launching a program that offers free AI services and up to 1 billion tokens per year to qualifying AI entrepreneurs on Huanglong Island. Shanghai is supplementing the effort with token subsidies of up to 50,000 yuan for startups. The incentives aim to accelerate AI innovation and attract talent to regional hubs.</p>
-      <div class="source">FACEBOOK</div>
+      <a href="https://www.youtube.com/watch?v=UPxBkg57xHY" target="_blank" rel="noopener noreferrer">Alphabet Stock News Today: How Google’s Push to Sell AI Chips Could Challenge Nvidia</a>
+      <p>Alphabet’s stock opened the holiday trading session at $292.91, valuing the company at $3.58 trillion with a price‑to‑earnings ratio of roughly 15.3, as it pivots toward selling its own AI chips to challenge Nvidia’s dominance. Analysts note the move could reshape the AI hardware market, especially as Google’s chips aim to integrate tightly with its cloud services. The strategic shift reflects growing competition among tech giants to capture the lucrative AI accelerator segment.</p>
+      <div class="source">YOUTUBE</div>
     </div>
     
   </div>
   
   
   
-  <div class="section-title" id="trends">Code Worth Adopting <span class="count">1 stories</span></div>
+  <div class="section-title" id="trends">Code Worth Adopting <span class="count">4 stories</span></div>
   <div class="columns-3">
     
     <div class="item">
-      <a href="https://x.com/suna_gaku/status/2136256839008600262" target="_blank" rel="noopener noreferrer">Google が公開した「2026 年に役立った 70 の AI 活用術 ...</a>
-      <p>Google announced a new Gemini Docs MCP API that lets developers fetch up‑to‑date documentation and plug it into custom Agent Skills. The release bundles the latest Gemini Docs version 3.36.4 and adds a streamlined "Skills" interface for precise code‑generation guidance. This matters because it reduces the guesswork in prompt engineering and lets AI assistants call documentation as a native tool, improving reliability for developers building AI‑augmented IDEs or code assistants. The public beta also includes example code for integrating the API with existing Claude or ChatGPT agents, making it immediately adoptable for teams looking to boost their coding workflows.</p>
-      <div class="source">X</div>
+      <a href="https://docs.foxglove.dev/changelog" target="_blank" rel="noopener noreferrer">Changelog | Foxglove Docs</a>
+      <p>Foxglove’s latest changelog adds a one‑click way to connect popular coding agents—Claude Code, Codex, and Cursor—to its desktop app via Settings → Personal → Agents & MCP. The update also opens the local MCP server to developer seats on the Free plan, expanding access for smaller teams. Additionally, the agent sidebar has been tweaked to reduce failed tool calls when agents ask clarifying questions, improving reliability for interactive coding sessions.</p>
+      <div class="source">DOCS</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://awesomeindie.com/product/ai-agent-task-board" target="_blank" rel="noopener noreferrer">AI Agent Task Manager - Run multiple AI coding agents</a>
+      <p>The AI Agent Task Manager, launched on 26 December 2026, offers a free board where developers can run multiple AI coding agents (Claude Code, Codex, Cursor) in parallel. Each workstream can queue tasks with full instructions, letting teams orchestrate complex coding pipelines without writing glue code. The product’s landing page notes zero comments and up‑votes so far, indicating it’s a brand‑new tool still gaining traction.</p>
+      <div class="source">AWESOMEINDIE</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://af.net/realtime/sparkey-ai-benchmark-analyzes-517814-pull-requests-to-track-ai-agent-coding-metrics" target="_blank" rel="noopener noreferrer">Sparkey AI Benchmark Analyzes 517,814 Pull Requests to Track AI…</a>
+      <p>Sparkey AI released its December 25 2026 edition of the Open SDLC and AI Coding Agent Benchmark, sampling 517,814 pull requests from 1,039 public GitHub repositories (an estimated weighted volume of 791,977 PRs). The study found the median PR size for humans at 79 lines versus 165 lines for AI‑generated PRs, providing concrete metrics for teams evaluating whether to adopt AI coding agents in their workflow.</p>
+      <div class="source">AF</div>
+    </div>
+    
+    <div class="item">
+      <a href="https://aiskill.market/blog/session-memory-vs-long-term-memory" target="_blank" rel="noopener noreferrer">Session Memory vs Long-Term Memory: Picking the Right Layer - AI Skill Market Blog | AI Skill Market</a>
+      <p>The AI Skill Market blog post “Session Memory vs Long‑Term Memory” explains why most agent frameworks should treat session memory as a context‑window problem, avoiding unnecessary persistent databases. It warns that reaching for full‑blown long‑term memory to solve short‑term context can add latency and complexity, and recommends mapping session data directly onto the next LLM prompt. The article cites practical examples of memory‑layer choices to help engineers pick the right implementation for their agents.</p>
+      <div class="source">AISKILL</div>
+    </div>
+    
+  </div>
+  
+  
+  
+  <div class="section-title" id="productivity">AI Productivity Tips <span class="count">1 stories</span></div>
+  <div class="columns-3">
+    
+    <div class="item">
+      <a href="https://makeaihq.com/guides/cluster/chatgpt-app-store-video-demo-creation" target="_blank" rel="noopener noreferrer">App Store Video Demos: Create Compelling ChatGPT Promos 2026 | MakeAIHQ</a>
+      <p>MakeAIHQ released a step‑by‑step guide for building App Store video demos that showcase ChatGPT‑powered apps. The guide claims that using a 30‑60 second demo structured around a 12‑second user interaction can achieve up to 5× higher install rates in 2026. It breaks the demo into five parts, illustrating a real‑world query (e.g., checking a yoga class schedule) and the resulting widget actions. By following this template, developers can streamline marketing production and boost app visibility, turning AI features into a concrete productivity advantage.</p>
+      <div class="source">MAKEAIHQ</div>
     </div>
     
   </div>
